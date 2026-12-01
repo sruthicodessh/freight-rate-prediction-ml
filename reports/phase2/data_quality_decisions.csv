@@ -1,0 +1,10 @@
+Column	Decision	Status
+weight	Negative → missing; add indicators	                 Confirmed
+market_index	Median imputation + indicator	             Provisional
+posted_rate	Investigate suspected multiplicative corruption	 Pending
+distance	Retain original values	                         Provisional
+quote_signal	Retain pending provenance verification	     Pending
+pickup/delivery	Support unseen categories                  	 Confirmed
+coordinates	Retain after range checks	                     Confirmed
+load_id	No duplicates or overlap	                         Confirmed
+date	Valid date ranges	                                Confirmed

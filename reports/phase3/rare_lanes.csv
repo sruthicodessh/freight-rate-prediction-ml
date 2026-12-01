@@ -1,0 +1,538 @@
+pickup,delivery,record_count
+Washington,Tucson,4
+Washington,Raleigh,4
+Tulsa,San Francisco,4
+Tampa,Raleigh,4
+Tampa,Reno,4
+Washington,Dayton,4
+Washington,Salt Lake City,4
+Washington,St. Louis,4
+Charleston,Las Vegas,4
+Charleston,Louisville,4
+Amarillo,Washington,4
+New Orleans,Dayton,4
+New Orleans,Green Bay,4
+Providence,San Francisco,4
+Providence,St. Louis,4
+Providence,Syracuse,4
+Providence,Tampa,4
+Providence,Louisville,4
+Providence,New York,4
+Providence,Raleigh,4
+Providence,Salt Lake City,4
+Detroit,Nashville,4
+Detroit,New Orleans,4
+Corpus Christi,Las Vegas,4
+Savannah,Albuquerque,4
+Las Vegas,Boston,4
+Jacksonville,Las Vegas,4
+Dallas,Tucson,4
+Dayton,Albuquerque,4
+Boston,Baltimore,4
+Tucson,Providence,4
+Charleston,St. Louis,4
+Providence,Toledo,4
+Raleigh,Albany,4
+Houston,Louisville,4
+Raleigh,Baltimore,4
+Raleigh,Dallas,4
+Raleigh,Indianapolis,4
+San Francisco,Reno,4
+Mobile,Dallas,4
+Las Vegas,Baltimore,4
+Providence,Kansas City,4
+Louisville,Washington,4
+Columbia,Dallas,4
+Cincinnati,Birmingham,4
+Albany,St. Louis,4
+Tucson,Detroit,4
+Grand Rapids,Birmingham,4
+Amarillo,Detroit,4
+San Francisco,Austin,4
+Montgomery,Las Vegas,4
+Baltimore,Charleston,4
+Austin,Salt Lake City,4
+Austin,Little Rock,4
+Indianapolis,Reno,4
+Albany,New Orleans,4
+Los Angeles,San Francisco,4
+Los Angeles,St. Louis,4
+Harrisburg,Boston,4
+Cincinnati,Dallas,4
+Buffalo,Tulsa,4
+Toledo,Las Vegas,4
+Providence,Boston,4
+Amarillo,Dallas,4
+Madison,Birmingham,4
+Dallas,Houston,4
+Dallas,Little Rock,4
+Raleigh,Las Vegas,4
+San Francisco,Louisville,4
+Madison,Dayton,4
+Madison,Green Bay,4
+Providence,Dallas,4
+Savannah,Providence,4
+Savannah,Salt Lake City,4
+Savannah,Dayton,4
+Albuquerque,St. Louis,4
+Baltimore,Philadelphia,4
+New Orleans,Chattanooga,4
+Las Vegas,Syracuse,4
+Tampa,Austin,4
+Tampa,Birmingham,4
+Austin,Raleigh,4
+Jacksonville,New Orleans,4
+Las Vegas,Greensboro,4
+Birmingham,Indianapolis,4
+Indianapolis,Boston,4
+San Francisco,Chattanooga,4
+San Francisco,Corpus Christi,4
+Amarillo,Baltimore,4
+Hartford,Birmingham,4
+Green Bay,Madison,4
+New Orleans,Toledo,4
+Fresno,Birmingham,4
+New Orleans,Albuquerque,4
+New Orleans,Austin,4
+Baltimore,St. Louis,4
+Providence,Albuquerque,4
+Providence,Birmingham,4
+Little Rock,Austin,4
+Louisville,San Francisco,4
+Louisville,Tampa,4
+Madison,New Orleans,4
+Raleigh,San Francisco,4
+Madison,Providence,4
+Corpus Christi,New Orleans,4
+Houston,Detroit,4
+Buffalo,Detroit,4
+Madison,Little Rock,4
+Boston,Las Vegas,4
+Dayton,Austin,4
+Montgomery,Birmingham,4
+Montgomery,Detroit,4
+Baltimore,Harrisburg,4
+Dayton,Corpus Christi,4
+Dayton,Detroit,4
+Charleston,Dallas,4
+Albuquerque,Austin,4
+Tampa,Green Bay,4
+Madison,Montgomery,4
+Dallas,Tampa,4
+Dallas,Toledo,4
+Louisville,Memphis,4
+Louisville,Reno,4
+Nashville,Las Vegas,4
+Indianapolis,Washington,4
+Dayton,Tampa,4
+New York,Indianapolis,4
+Detroit,Syracuse,4
+Baton Rouge,Madison,4
+Reno,Green Bay,4
+Atlanta,Dallas,4
+Hartford,Providence,4
+Salt Lake City,San Antonio,4
+Salt Lake City,Toledo,4
+Tucson,San Francisco,4
+Chattanooga,Dallas,4
+Dallas,Phoenix,4
+Houston,Salt Lake City,4
+Grand Rapids,Las Vegas,4
+Louisville,El Paso,4
+Louisville,Green Bay,4
+Indianapolis,Houston,4
+Baltimore,Dayton,4
+Dayton,Washington,4
+Detroit,Amarillo,4
+Detroit,Atlanta,4
+Chattanooga,Salt Lake City,4
+Chattanooga,St. Louis,4
+Austin,Tampa,4
+Austin,Toledo,4
+Tulsa,Baltimore,4
+Tulsa,Madison,4
+Tulsa,New Orleans,4
+Reno,Madison,4
+Reno,New Orleans,4
+Dallas,Dayton,4
+Dallas,El Paso,4
+Memphis,Dayton,4
+Austin,Amarillo,4
+Louisville,Indianapolis,4
+Louisville,Jacksonville,4
+Dayton,Reno,4
+Shreveport,Washington,4
+St. Louis,Charleston,4
+Chattanooga,Boston,4
+Milwaukee,Austin,4
+Richmond,Washington,4
+Corpus Christi,Tulsa,4
+Salt Lake City,Corpus Christi,4
+Salt Lake City,Dayton,4
+Salt Lake City,Grand Rapids,4
+Las Vegas,Tampa,4
+St. Louis,Grand Rapids,4
+St. Louis,Harrisburg,4
+St. Louis,Louisville,4
+St. Louis,Lubbock,4
+St. Louis,Madison,4
+New York,Las Vegas,4
+New York,Louisville,4
+Dayton,Las Vegas,4
+Detroit,Columbia,4
+Dallas,Baltimore,4
+Memphis,Louisville,4
+Birmingham,Albany,4
+Birmingham,Amarillo,4
+Birmingham,Baltimore,4
+Washington,Fresno,4
+Memphis,New Orleans,4
+Charleston,Washington,4
+Baltimore,Madison,4
+Austin,Buffalo,4
+Austin,Dallas,4
+Austin,Dayton,4
+St. Louis,Hartford,4
+St. Louis,Lexington,4
+Washington,Shreveport,4
+Washington,Columbia,4
+Washington,Tulsa,4
+New Orleans,Indianapolis,4
+New Orleans,Kansas City,4
+New Orleans,El Paso,3
+Albany,Greensboro,3
+Washington,Louisville,3
+Washington,Reno,3
+Washington,Indianapolis,3
+Washington,Houston,3
+Tulsa,Providence,3
+Albany,Las Vegas,3
+St. Louis,Las Vegas,3
+St. Louis,Jacksonville,3
+St. Louis,Savannah,3
+St. Louis,San Antonio,3
+Austin,Charleston,3
+Austin,Birmingham,3
+Detroit,Birmingham,3
+St. Louis,Richmond,3
+St. Louis,Montgomery,3
+St. Louis,Milwaukee,3
+St. Louis,Detroit,3
+St. Louis,Albuquerque,3
+Las Vegas,Montgomery,3
+Las Vegas,Milwaukee,3
+Dayton,San Francisco,3
+Little Rock,Dallas,3
+Louisville,Harrisburg,3
+Houston,San Francisco,3
+Louisville,Milwaukee,3
+Detroit,Corpus Christi,3
+Louisville,Buffalo,3
+Louisville,Austin,3
+Las Vegas,Lubbock,3
+Las Vegas,Jacksonville,3
+Corpus Christi,Dayton,3
+Corpus Christi,Birmingham,3
+Jacksonville,Dallas,3
+Fresno,Detroit,3
+Jacksonville,St. Louis,3
+Albuquerque,Salt Lake City,3
+Savannah,Washington,3
+Savannah,Harrisburg,3
+Savannah,Dallas,3
+Savannah,Tampa,3
+Savannah,San Francisco,3
+Birmingham,Chattanooga,3
+Little Rock,Louisville,3
+Little Rock,Las Vegas,3
+Toledo,Lubbock,3
+St. Louis,Washington,3
+Birmingham,Tulsa,3
+Savannah,Lubbock,3
+Savannah,Birmingham,3
+Savannah,Baltimore,3
+Providence,Las Vegas,3
+Providence,Detroit,3
+Birmingham,Dayton,3
+Boston,Birmingham,3
+Boston,Austin,3
+Baltimore,Indianapolis,3
+Las Vegas,Fresno,3
+Albuquerque,Las Vegas,3
+Indianapolis,Dallas,3
+Jacksonville,Indianapolis,3
+Little Rock,Salt Lake City,3
+New York,Reno,3
+New York,Providence,3
+Las Vegas,Buffalo,3
+Birmingham,Dallas,3
+San Francisco,Washington,3
+Harrisburg,Tampa,3
+Las Vegas,Charleston,3
+Raleigh,Detroit,3
+Chattanooga,Little Rock,3
+Harrisburg,Salt Lake City,3
+Harrisburg,Providence,3
+Boston,Washington,3
+Houston,Little Rock,3
+Houston,Las Vegas,3
+Providence,Washington,3
+Little Rock,New Orleans,3
+Las Vegas,New York,3
+Austin,Harrisburg,3
+San Francisco,Birmingham,3
+San Francisco,Albuquerque,3
+San Antonio,New Orleans,3
+San Francisco,Philadelphia,3
+San Francisco,Las Vegas,3
+Dallas,Jacksonville,3
+Raleigh,Madison,3
+Madison,Charleston,3
+San Francisco,Dayton,3
+Indianapolis,Birmingham,3
+Indianapolis,Austin,3
+Indianapolis,Little Rock,3
+Detroit,Austin,3
+Syracuse,St. Louis,3
+Boston,Dallas,3
+Fresno,Austin,3
+Detroit,Memphis,3
+Detroit,Madison,3
+Buffalo,New Orleans,3
+Dallas,Lubbock,3
+Green Bay,Salt Lake City,3
+Chattanooga,Las Vegas,3
+Reno,Austin,3
+Buffalo,Dayton,3
+Madison,Reno,3
+Houston,Birmingham,3
+Milwaukee,Indianapolis,3
+Birmingham,San Francisco,3
+Tampa,Louisville,3
+Las Vegas,El Paso,3
+Las Vegas,Dallas,3
+Austin,Milwaukee,3
+New Orleans,Syracuse,3
+New Orleans,San Francisco,3
+New Orleans,Memphis,3
+Corpus Christi,St. Louis,3
+Detroit,St. Louis,3
+Detroit,San Francisco,3
+Reno,Dallas,3
+Detroit,Tampa,3
+Salt Lake City,New Orleans,3
+Austin,Savannah,3
+Tampa,New Orleans,3
+Detroit,Albuquerque,3
+Baltimore,Detroit,3
+Memphis,Dallas,3
+Memphis,Austin,3
+Salt Lake City,Louisville,3
+Salt Lake City,Las Vegas,3
+Fresno,Salt Lake City,3
+Tulsa,Little Rock,3
+Tulsa,Las Vegas,3
+Las Vegas,San Francisco,3
+Corpus Christi,Washington,3
+Salt Lake City,Albuquerque,3
+Detroit,Providence,3
+Dallas,Green Bay,3
+Albany,Detroit,3
+Memphis,Salt Lake City,3
+Washington,Kansas City,3
+Washington,Jacksonville,3
+Birmingham,Providence,3
+Birmingham,New York,3
+Washington,Little Rock,3
+New Orleans,Las Vegas,3
+Green Bay,Birmingham,3
+Tulsa,Tampa,3
+Tulsa,St. Louis,3
+Washington,Boston,3
+Washington,Albuquerque,2
+Washington,Austin,2
+Washington,Savannah,2
+Washington,Philadelphia,2
+Washington,Baton Rouge,2
+Little Rock,St. Louis,2
+Austin,New Orleans,2
+Austin,St. Louis,2
+Toledo,Birmingham,2
+Tampa,St. Louis,2
+Tampa,Salt Lake City,2
+Birmingham,Savannah,2
+Tampa,Madison,2
+Las Vegas,Corpus Christi,2
+Albuquerque,Baltimore,2
+Austin,Washington,2
+Indianapolis,Detroit,2
+Dallas,Washington,2
+Dallas,Tulsa,2
+Austin,Louisville,2
+Dayton,Louisville,2
+Indianapolis,Lubbock,2
+Indianapolis,Las Vegas,2
+Detroit,Baltimore,2
+Tampa,Baltimore,2
+Birmingham,Louisville,2
+Birmingham,Las Vegas,2
+Dayton,Birmingham,2
+Las Vegas,Louisville,2
+Albuquerque,Detroit,2
+Harrisburg,Birmingham,2
+Birmingham,Milwaukee,2
+Toledo,Dallas,2
+Las Vegas,Green Bay,2
+Greensboro,Las Vegas,2
+Birmingham,New Orleans,2
+Louisville,Dallas,2
+Jacksonville,Louisville,2
+Shreveport,Las Vegas,2
+Green Bay,St. Louis,2
+Dallas,Providence,2
+Houston,St. Louis,2
+Louisville,Dayton,2
+St. Louis,Green Bay,2
+Austin,Fresno,2
+New York,Dallas,2
+Dayton,St. Louis,2
+New York,Harrisburg,2
+Detroit,Chattanooga,2
+St. Louis,Boston,2
+Louisville,Las Vegas,2
+St. Louis,Salt Lake City,2
+Dayton,Little Rock,2
+Detroit,Boston,2
+St. Louis,Providence,2
+St. Louis,Toledo,2
+St. Louis,Little Rock,2
+St. Louis,Shreveport,2
+Austin,Detroit,2
+Washington,New Orleans,2
+Washington,Madison,2
+Washington,Charleston,2
+New Orleans,Louisville,2
+Dallas,Amarillo,2
+Dallas,Birmingham,2
+Birmingham,Austin,2
+Salt Lake City,Austin,2
+Kansas City,Louisville,2
+New Orleans,Detroit,2
+New Orleans,Little Rock,2
+Washington,Las Vegas,2
+Dallas,Fresno,2
+Salt Lake City,Birmingham,2
+Madison,Washington,2
+Reno,Providence,2
+Las Vegas,St. Louis,2
+Las Vegas,Salt Lake City,2
+Boston,Louisville,2
+Raleigh,St. Louis,2
+Madison,Dallas,2
+Detroit,Las Vegas,2
+Green Bay,Louisville,2
+Savannah,Louisville,2
+New Orleans,Columbia,2
+New Orleans,Tulsa,2
+Little Rock,Birmingham,2
+Corpus Christi,Dallas,2
+El Paso,Las Vegas,2
+Louisville,New Orleans,2
+Little Rock,Albuquerque,2
+Louisville,Oklahoma City,2
+Baltimore,Salt Lake City,2
+Providence,Buffalo,2
+Providence,Dayton,2
+Las Vegas,Austin,2
+Savannah,Detroit,2
+Fresno,Dallas,2
+Dallas,Grand Rapids,2
+Salt Lake City,Indianapolis,2
+Detroit,Savannah,2
+Detroit,Reno,2
+Salt Lake City,St. Louis,2
+Salt Lake City,San Francisco,2
+New Orleans,Salt Lake City,2
+New Orleans,Madison,2
+Green Bay,Dallas,2
+New Orleans,St. Louis,2
+Dallas,Memphis,2
+Dallas,New Orleans,2
+Buffalo,Austin,2
+Providence,Savannah,2
+Birmingham,Harrisburg,2
+Detroit,Louisville,2
+Dallas,Louisville,2
+Dallas,Madison,2
+Raleigh,Birmingham,2
+San Francisco,Baltimore,2
+Corpus Christi,Louisville,2
+Providence,Little Rock,2
+San Francisco,Tulsa,2
+Washington,Harrisburg,1
+Washington,Birmingham,1
+Washington,Dallas,1
+Louisville,Birmingham,1
+Las Vegas,Madison,1
+Las Vegas,Little Rock,1
+Greensboro,St. Louis,1
+Birmingham,Madison,1
+Corpus Christi,Albany,1
+Little Rock,Providence,1
+Austin,Las Vegas,1
+Las Vegas,Houston,1
+Austin,Providence,1
+Baltimore,Dallas,1
+Birmingham,Salt Lake City,1
+Tampa,Detroit,1
+Albuquerque,Birmingham,1
+Las Vegas,Detroit,1
+Birmingham,St. Louis,1
+Little Rock,San Francisco,1
+Washington,Detroit,1
+St. Louis,Dallas,1
+St. Louis,Birmingham,1
+Little Rock,Detroit,1
+Detroit,Green Bay,1
+Baltimore,Las Vegas,1
+St. Louis,New Orleans,1
+Dallas,Reno,1
+Dallas,Raleigh,1
+St. Louis,Tampa,1
+Austin,Baltimore,1
+Louisville,Detroit,1
+Little Rock,Baltimore,1
+Louisville,Salt Lake City,1
+Louisville,St. Louis,1
+Savannah,Corpus Christi,1
+Las Vegas,Birmingham,1
+Birmingham,Washington,1
+Birmingham,Detroit,1
+Baltimore,New Orleans,1
+Dallas,Salt Lake City,1
+Louisville,Little Rock,1
+Savannah,Indianapolis,1
+Harrisburg,Detroit,1
+Dallas,San Francisco,1
+Dallas,Savannah,1
+Detroit,Dallas,1
+Providence,New Orleans,1
+Birmingham,El Paso,1
+Madison,Las Vegas,1
+Boston,Detroit,1
+Detroit,Washington,1
+New Orleans,Providence,1
+Salt Lake City,Washington,1
+Salt Lake City,Tampa,1
+Dallas,Detroit,1
+Dallas,Corpus Christi,1
+Madison,Salt Lake City,1
+Madison,St. Louis,1
+Las Vegas,Reno,1
+Salt Lake City,Dallas,1
+Salt Lake City,Detroit,1
+Las Vegas,Tulsa,1
+Salt Lake City,Baltimore,1
+Dallas,Harrisburg,1
+Dallas,Albuquerque,1
+New Orleans,Dallas,1

@@ -1,0 +1,593 @@
+load_id,pickup,delivery,equipment,weight,distance,date,posted_rate
+TR-000069,Amarillo,Dayton,Reefer,-36559.0,1334.2,2025-01-01,2831.27
+TR-000205,Fresno,Tucson,Dry Van,-26670.0,496.2,2025-01-02,1046.92
+TR-000207,Columbia,Raleigh,Reefer,-20003.0,411.3,2025-01-02,959.15
+TR-000226,Greensboro,Lubbock,Reefer,-23981.0,1317.4,2025-01-02,2836.0
+TR-000324,Richmond,San Francisco,Reefer,,2848.8,2025-01-03,5430.07
+TR-000377,Madison,Providence,Dry Van,-41397.0,1331.1,2025-01-03,2522.54
+TR-000447,Albuquerque,Albany,Reefer,-37215.0,2438.3,2025-01-03,4841.57
+TR-000496,Montgomery,Dayton,Dry Van,-31214.0,715.9,2025-01-04,1473.78
+TR-000642,Tulsa,Indianapolis,Dry Van,-41023.0,582.4,2025-01-05,1264.33
+TR-000649,Tulsa,Mobile,Reefer,,467.0,2025-01-05,1178.03
+TR-000695,Los Angeles,Fresno,Reefer,,432.6,2025-01-05,1022.13
+TR-000733,El Paso,Hartford,Reefer,,2497.6,2025-01-05,4991.6
+TR-000807,Cincinnati,Buffalo,Dry Van,-28320.0,676.1,2025-01-06,1307.76
+TR-000912,Washington,Kansas City,Dry Van,,887.8,2025-01-06,1643.25
+TR-000943,Jacksonville,Corpus Christi,Dry Van,,833.9,2025-01-06,1602.03
+TR-000964,Greensboro,Madison,Reefer,,640.8,2025-01-07,1466.95
+TR-001010,Richmond,Savannah,Dry Van,,550.2,2025-01-07,1161.37
+TR-001022,Albuquerque,Reno,Dry Van,,678.8,2025-01-07,1318.04
+TR-001059,Charleston,Indianapolis,Dry Van,,714.8,2025-01-07,1431.3
+TR-001094,Cincinnati,Albany,Dry Van,-25153.0,1058.5,2025-01-07,1907.83
+TR-001133,Detroit,Chattanooga,Reefer,,685.5,2025-01-08,1584.23
+TR-001140,Tulsa,Shreveport,Dry Van,,203.9,2025-01-08,513.76
+TR-001208,Shreveport,Montgomery,Reefer,,448.5,2025-01-08,1192.17
+TR-001254,Boston,Albuquerque,Reefer,,2505.0,2025-01-08,5094.91
+TR-001348,Baton Rouge,Savannah,Dry Van,-25569.0,773.5,2025-01-09,1529.4
+TR-001351,Cincinnati,Harrisburg,Dry Van,-33033.0,607.7,2025-01-09,1211.22
+TR-001530,Baltimore,Birmingham,Dry Van,-31309.0,1052.8,2025-01-10,1982.49
+TR-001619,Dallas,Columbia,Dry Van,-39700.0,784.5,2025-01-11,1634.52
+TR-001688,Philadelphia,Little Rock,Flatbed,-21304.0,1277.4,2025-01-11,2414.39
+TR-001717,Indianapolis,Richmond,Dry Van,-19389.0,788.5,2025-01-11,1456.42
+TR-001737,New York,Washington,Dry Van,,238.4,2025-01-11,558.26
+TR-001836,Kansas City,Milwaukee,Dry Van,-43143.0,183.1,2025-01-12,455.48
+TR-001857,Harrisburg,Philadelphia,Dry Van,,347.4,2025-01-12,734.07
+TR-001897,Albuquerque,Lexington,Reefer,-35820.0,1620.9,2025-01-12,3312.79
+TR-001909,Harrisburg,Atlanta,Flatbed,,636.7,2025-01-12,1333.91
+TR-001924,Mobile,New York,Flatbed,,1176.6,2025-01-12,2382.74
+TR-001929,Columbia,Corpus Christi,Dry Van,-31266.0,1023.9,2025-01-12,1964.55
+TR-001932,Boston,Oklahoma City,Reefer,,2050.9,2025-01-13,3900.67
+TR-001940,El Paso,Grand Rapids,Dry Van,-34419.0,1749.3,2025-01-13,3085.22
+TR-001965,Louisville,Boston,Dry Van,,1169.7,2025-01-13,2267.0
+TR-001996,Shreveport,Buffalo,Dry Van,,1180.2,2025-01-13,2145.38
+TR-002065,Syracuse,Kansas City,Flatbed,,885.1,2025-01-13,1821.02
+TR-002263,Indianapolis,Buffalo,Dry Van,-35662.0,701.7,2025-01-15,1408.51
+TR-002288,Raleigh,Little Rock,Flatbed,-21912.0,975.8,2025-01-15,1982.96
+TR-002509,New York,Grand Rapids,Flatbed,,794.9,2025-01-16,1746.09
+TR-002905,El Paso,Little Rock,Dry Van,,1219.5,2025-01-19,2345.33
+TR-003017,Amarillo,Montgomery,Reefer,,1244.9,2025-01-19,2651.28
+TR-003051,Lubbock,Columbia,Dry Van,,1227.9,2025-01-20,2477.86
+TR-003149,Bakersfield,Lubbock,Dry Van,-26774.0,1181.9,2025-01-20,2173.59
+TR-003208,Reno,Washington,Dry Van,-23219.0,2610.4,2025-01-21,4272.97
+TR-003345,Richmond,Oklahoma City,Dry Van,-30966.0,1520.0,2025-01-22,2908.61
+TR-003464,Columbia,Buffalo,Dry Van,-35975.0,644.3,2025-01-22,1282.43
+TR-003531,Baton Rouge,Bakersfield,Dry Van,,1632.0,2025-01-23,2933.12
+TR-003585,Tucson,Tampa,Reefer,-33623.0,1816.5,2025-01-23,3806.41
+TR-003599,Austin,Jacksonville,Dry Van,,1046.8,2025-01-23,2102.13
+TR-003626,Detroit,Savannah,Flatbed,-26389.0,820.4,2025-01-23,1647.44
+TR-003717,Syracuse,Jacksonville,Dry Van,,1006.4,2025-01-24,1964.87
+TR-003915,Montgomery,Lexington,Flatbed,,472.5,2025-01-25,1072.72
+TR-004288,Boston,Phoenix,Dry Van,,3237.4,2025-01-27,5315.83
+TR-004322,Green Bay,Little Rock,Reefer,,875.8,2025-01-28,1922.91
+TR-004369,Milwaukee,Atlanta,Dry Van,-38269.0,430.3,2025-01-28,944.5
+TR-004475,Boston,Oklahoma City,Flatbed,,1973.5,2025-01-29,3963.79
+TR-004701,Mobile,Milwaukee,Flatbed,-32186.0,638.1,2025-01-30,1457.06
+TR-004722,Chattanooga,Providence,Reefer,,1167.4,2025-01-30,2436.74
+TR-004779,Milwaukee,Toledo,Reefer,-37920.0,329.8,2025-01-31,841.8
+TR-004941,Baton Rouge,Kansas City,Dry Van,-37415.0,735.0,2025-02-01,1582.26
+TR-004961,Toledo,Louisville,Reefer,,432.4,2025-02-01,1031.91
+TR-004984,Tucson,Madison,Reefer,,1778.4,2025-02-01,3506.38
+TR-005016,Richmond,Lexington,Flatbed,,527.1,2025-02-01,1128.5
+TR-005035,San Antonio,Tucson,Dry Van,-47500.0,1053.5,2025-02-01,2178.09
+TR-005065,Greensboro,Fresno,Reefer,,2439.4,2025-02-01,4821.1
+TR-005116,Lubbock,Mobile,Dry Van,-29509.0,825.3,2025-02-02,1658.98
+TR-005153,Harrisburg,Milwaukee,Dry Van,-35486.0,641.6,2025-02-02,1280.91
+TR-005237,Oklahoma City,Baton Rouge,Reefer,-47500.0,459.1,2025-02-02,1207.21
+TR-005585,Phoenix,Lubbock,Flatbed,,1144.8,2025-02-05,2432.22
+TR-005604,Los Angeles,Boston,Reefer,,3178.0,2025-02-05,6546.69
+TR-005665,Albuquerque,Corpus Christi,Dry Van,-31737.0,1066.5,2025-02-05,2179.79
+TR-005672,Washington,Providence,Flatbed,,516.6,2025-02-05,1179.88
+TR-005764,Grand Rapids,Green Bay,Flatbed,-13852.0,112.5,2025-02-06,303.23
+TR-005859,Albuquerque,Lubbock,Dry Van,,805.8,2025-02-06,1714.57
+TR-005945,Grand Rapids,Mobile,Flatbed,,967.7,2025-02-07,2035.7
+TR-006029,Toledo,Phoenix,Dry Van,,2341.6,2025-02-07,4113.82
+TR-006081,Shreveport,Madison,Dry Van,-43727.0,741.5,2025-02-08,1556.39
+TR-006231,Columbia,Dayton,Flatbed,-38350.0,467.1,2025-02-09,1097.17
+TR-006354,Syracuse,Mobile,Reefer,-33622.0,1205.8,2025-02-09,2545.65
+TR-006356,Oklahoma City,Green Bay,Flatbed,-34854.0,1200.2,2025-02-09,2490.93
+TR-006408,San Antonio,Hartford,Dry Van,,1894.8,2025-02-10,3345.35
+TR-006485,Providence,Austin,Dry Van,-11574.0,2116.5,2025-02-10,3731.75
+TR-006530,San Francisco,Syracuse,Dry Van,-46334.0,2796.0,2025-02-11,4936.96
+TR-006563,New Orleans,San Antonio,Dry Van,,508.4,2025-02-11,1130.47
+TR-006729,Tampa,Phoenix,Dry Van,,2054.0,2025-02-12,3687.11
+TR-006906,Amarillo,Lexington,Dry Van,,1364.3,2025-02-13,2523.21
+TR-006943,Richmond,Cincinnati,Flatbed,,653.8,2025-02-13,1436.82
+TR-006982,Fresno,Montgomery,Flatbed,-22094.0,2255.6,2025-02-14,9825.71
+TR-007001,Albany,Nashville,Dry Van,-33443.0,1259.9,2025-02-14,2402.86
+TR-007076,Fort Wayne,Hartford,Dry Van,,828.9,2025-02-14,1545.06
+TR-007121,Toledo,New York,Flatbed,-36244.0,664.8,2025-02-15,1419.72
+TR-007124,Dayton,San Antonio,Flatbed,-43764.0,1166.8,2025-02-15,2486.46
+TR-007176,Madison,Lubbock,Reefer,-33268.0,1177.2,2025-02-15,2676.62
+TR-007285,Louisville,Greensboro,Reefer,,334.8,2025-02-16,912.08
+TR-007322,Raleigh,Boston,Dry Van,,611.8,2025-02-16,1230.12
+TR-007337,Philadelphia,Fort Wayne,Dry Van,,773.5,2025-02-16,1491.96
+TR-007373,Indianapolis,Baton Rouge,Dry Van,,733.2,2025-02-16,1518.68
+TR-007407,Fort Wayne,Los Angeles,Dry Van,-22288.0,2243.4,2025-02-16,3718.73
+TR-007433,Corpus Christi,San Francisco,Dry Van,,1905.7,2025-02-17,3510.14
+TR-007828,Montgomery,Raleigh,Dry Van,,668.2,2025-02-19,1416.71
+TR-007982,Nashville,Providence,Flatbed,,1250.3,2025-02-20,2677.43
+TR-007988,Philadelphia,Mobile,Dry Van,-46187.0,1137.7,2025-02-20,2262.9
+TR-008072,Charleston,Albuquerque,Dry Van,-44513.0,1934.8,2025-02-21,3697.48
+TR-008171,Philadelphia,Indianapolis,Reefer,-33259.0,991.6,2025-02-21,2153.88
+TR-008223,Atlanta,Salt Lake City,Dry Van,-17202.0,1802.2,2025-02-22,3256.71
+TR-008327,Lexington,Buffalo,Dry Van,,564.8,2025-02-22,1126.31
+TR-008385,Memphis,Philadelphia,Dry Van,-45588.0,1073.2,2025-02-23,2137.58
+TR-008390,Little Rock,Oklahoma City,Dry Van,,512.2,2025-02-23,1107.68
+TR-008395,Bakersfield,Corpus Christi,Dry Van,,1504.8,2025-02-23,2779.57
+TR-008413,Richmond,Toledo,Flatbed,,585.1,2025-02-23,1242.46
+TR-008439,Bakersfield,Albuquerque,Reefer,,527.3,2025-02-23,1239.25
+TR-008583,Corpus Christi,Lubbock,Dry Van,,321.8,2025-02-24,809.24
+TR-008666,Raleigh,Boston,Dry Van,,622.2,2025-02-25,1298.58
+TR-008669,New York,Hartford,Dry Van,-40990.0,128.8,2025-02-25,347.4
+TR-008680,Philadelphia,Phoenix,Dry Van,-38584.0,3037.2,2025-02-25,5230.11
+TR-008700,Grand Rapids,Mobile,Dry Van,,968.7,2025-02-25,1973.99
+TR-008746,Atlanta,Kansas City,Reefer,-29292.0,505.6,2025-02-25,1236.65
+TR-008833,Baton Rouge,Lubbock,Dry Van,-17972.0,509.1,2025-02-26,1145.46
+TR-008922,Toledo,Memphis,Dry Van,-39252.0,644.1,2025-02-26,1401.79
+TR-008963,Fort Wayne,New York,Reefer,,758.1,2025-02-27,1600.17
+TR-009115,Columbia,Hartford,Dry Van,-27961.0,827.0,2025-02-28,1620.28
+TR-009215,Phoenix,Syracuse,Flatbed,,2804.3,2025-02-28,5271.29
+TR-009295,Baton Rouge,Providence,Dry Van,-14411.0,1688.6,2025-03-01,3073.91
+TR-009373,Little Rock,Oklahoma City,Dry Van,-34965.0,501.0,2025-03-01,1159.96
+TR-009457,Birmingham,Reno,Flatbed,,2137.5,2025-03-02,4140.49
+TR-009791,Milwaukee,Philadelphia,Reefer,-27392.0,945.7,2025-03-04,2089.56
+TR-009815,Baton Rouge,Indianapolis,Dry Van,-29644.0,710.1,2025-03-04,1526.14
+TR-009943,Los Angeles,Memphis,Flatbed,-34189.0,1930.2,2025-03-05,4107.41
+TR-010143,Jacksonville,Greensboro,Reefer,,353.1,2025-03-06,960.68
+TR-010235,Raleigh,Salt Lake City,Reefer,-32385.0,2385.8,2025-03-07,4971.93
+TR-010239,Baton Rouge,Little Rock,Dry Van,,317.4,2025-03-07,808.93
+TR-010355,Montgomery,Houston,Dry Van,,602.9,2025-03-07,1355.81
+TR-010371,Cincinnati,Louisville,Reefer,-37791.0,75.1,2025-03-07,249.26
+TR-010376,Atlanta,Memphis,Reefer,-37994.0,224.6,2025-03-07,687.4
+TR-010397,Chattanooga,Buffalo,Dry Van,-30886.0,759.1,2025-03-08,1532.27
+TR-010481,Salt Lake City,New York,Dry Van,-45975.0,2543.5,2025-03-08,4558.3
+TR-010482,Green Bay,San Francisco,Reefer,,2226.5,2025-03-08,4377.17
+TR-010484,Bakersfield,Greensboro,Dry Van,-38018.0,2262.7,2025-03-08,4214.2
+TR-010516,Lubbock,Fort Wayne,Dry Van,,1327.4,2025-03-08,2526.19
+TR-010557,Bakersfield,Albuquerque,Dry Van,-31176.0,517.5,2025-03-08,1121.42
+TR-010592,Richmond,New York,Reefer,,268.9,2025-03-09,700.34
+TR-010604,Philadelphia,Lubbock,Dry Van,,1953.2,2025-03-09,3631.64
+TR-010616,Baton Rouge,Nashville,Dry Van,-26972.0,519.7,2025-03-09,1153.66
+TR-010632,Philadelphia,Tampa,Reefer,-32853.0,1319.2,2025-03-09,2790.37
+TR-010652,Fort Wayne,Hartford,Dry Van,-36505.0,842.7,2025-03-09,1657.43
+TR-010785,El Paso,Kansas City,Reefer,-28808.0,1352.9,2025-03-10,2974.51
+TR-010846,Syracuse,Houston,Dry Van,,1501.3,2025-03-10,2835.15
+TR-010917,Nashville,Houston,Flatbed,,592.5,2025-03-11,1380.71
+TR-010951,Mobile,Philadelphia,Dry Van,-25596.0,1176.5,2025-03-11,2200.87
+TR-010995,Phoenix,Toledo,Dry Van,,2262.0,2025-03-11,4123.25
+TR-011048,Toledo,Cincinnati,Dry Van,,436.4,2025-03-12,967.89
+TR-011097,Hartford,Nashville,Dry Van,,1079.4,2025-03-12,2129.88
+TR-011101,Montgomery,Boston,Flatbed,,1260.3,2025-03-12,2816.31
+TR-011244,Indianapolis,Austin,Dry Van,,1010.5,2025-03-13,2060.86
+TR-011364,Savannah,Charleston,Dry Van,,190.5,2025-03-14,148.72
+TR-011443,Buffalo,Detroit,Reefer,,387.8,2025-03-14,920.89
+TR-011659,Cincinnati,Columbia,Flatbed,,318.0,2025-03-15,823.0
+TR-011676,San Antonio,Amarillo,Dry Van,,523.7,2025-03-16,1196.4
+TR-011682,Syracuse,San Francisco,Flatbed,-17197.0,2804.1,2025-03-16,5210.52
+TR-011858,Richmond,Chattanooga,Reefer,-29838.0,722.8,2025-03-17,1683.11
+TR-011875,Tulsa,Oklahoma City,Dry Van,-27265.0,308.3,2025-03-17,767.27
+TR-011894,Cincinnati,Fort Wayne,Flatbed,,356.6,2025-03-17,916.15
+TR-011899,Charleston,Cincinnati,Reefer,-40011.0,531.9,2025-03-17,1346.63
+TR-011945,Shreveport,San Francisco,Dry Van,,2014.9,2025-03-17,3791.62
+TR-012027,Dallas,San Antonio,Dry Van,,348.5,2025-03-18,884.1
+TR-012100,Atlanta,Milwaukee,Dry Van,-22281.0,412.1,2025-03-18,918.2
+TR-012125,Hartford,Memphis,Dry Van,-20388.0,1132.2,2025-03-18,2197.21
+TR-012146,Corpus Christi,Houston,Dry Van,-26071.0,207.9,2025-03-18,532.52
+TR-012163,Fort Wayne,Tampa,Dry Van,,1049.7,2025-03-19,2031.32
+TR-012266,Little Rock,Amarillo,Flatbed,-25162.0,833.8,2025-03-19,1999.43
+TR-012267,Houston,Hartford,Flatbed,-18850.0,1671.6,2025-03-19,3499.3
+TR-012290,Phoenix,Harrisburg,Reefer,-34542.0,2709.4,2025-03-19,5736.36
+TR-012329,Grand Rapids,Lexington,Dry Van,,541.7,2025-03-20,1145.68
+TR-012400,Fort Wayne,Louisville,Flatbed,-43588.0,377.2,2025-03-20,1004.79
+TR-012555,Memphis,Columbia,Dry Van,,438.1,2025-03-21,1005.42
+TR-012592,Los Angeles,Richmond,Reefer,-47500.0,2749.0,2025-03-21,5741.43
+TR-012608,Cincinnati,Tulsa,Reefer,-31553.0,644.8,2025-03-21,1677.13
+TR-012636,Harrisburg,Baltimore,Dry Van,-35664.0,358.9,2025-03-22,832.0
+TR-012651,Albuquerque,Indianapolis,Dry Van,-16229.0,1361.3,2025-03-22,2567.26
+TR-012678,Amarillo,Boston,Reefer,,2292.8,2025-03-22,5049.31
+TR-012689,Greensboro,Atlanta,Flatbed,,272.1,2025-03-22,725.25
+TR-012706,Columbia,Green Bay,Flatbed,-27099.0,851.1,2025-03-22,1864.29
+TR-012716,Memphis,Phoenix,Dry Van,,1910.5,2025-03-22,3488.39
+TR-012790,Phoenix,Hartford,Dry Van,,2986.4,2025-03-23,5475.01
+TR-012813,Jacksonville,Tulsa,Dry Van,-18229.0,711.1,2025-03-23,1459.42
+TR-012833,Montgomery,Albany,Dry Van,-28855.0,1383.5,2025-03-23,2544.56
+TR-013158,Baton Rouge,Houston,Dry Van,,162.7,2025-03-25,462.54
+TR-013211,Shreveport,Milwaukee,Dry Van,,611.8,2025-03-25,1340.16
+TR-013618,Los Angeles,Shreveport,Dry Van,,1740.3,2025-03-27,3588.84
+TR-013621,Fort Wayne,Philadelphia,Dry Van,-47500.0,789.2,2025-03-28,1704.51
+TR-013652,Bakersfield,Mobile,Reefer,,1885.1,2025-03-28,4508.64
+TR-013755,Oklahoma City,Little Rock,Dry Van,-30923.0,483.8,2025-03-28,1122.57
+TR-013769,Mobile,Los Angeles,Flatbed,,2037.7,2025-03-29,4122.71
+TR-013940,Reno,Tampa,Dry Van,-32295.0,2276.2,2025-03-29,4058.01
+TR-013959,Corpus Christi,Nashville,Dry Van,,764.0,2025-03-30,1686.46
+TR-014070,Mobile,Amarillo,Dry Van,-39826.0,1090.4,2025-03-30,2359.03
+TR-014144,Nashville,Lubbock,Dry Van,-22911.0,955.9,2025-03-31,1917.71
+TR-014209,Milwaukee,Chattanooga,Dry Van,,382.4,2025-03-31,915.26
+TR-014493,Lexington,St. Louis,Reefer,,341.9,2025-04-02,860.15
+TR-014563,Chattanooga,Richmond,Dry Van,-45128.0,733.2,2025-04-02,1580.42
+TR-014668,Corpus Christi,Cincinnati,Reefer,,923.6,2025-04-03,2167.27
+TR-014679,Harrisburg,Tucson,Dry Van,,2392.5,2025-04-03,4511.95
+TR-014699,Phoenix,Oklahoma City,Flatbed,-25970.0,1242.3,2025-04-03,2663.93
+TR-014792,Nashville,Bakersfield,Dry Van,-41195.0,1917.1,2025-04-03,3698.21
+TR-014819,St. Louis,Madison,Reefer,-29310.0,277.7,2025-04-04,760.37
+TR-014952,Mobile,Columbia,Dry Van,,424.7,2025-04-04,939.14
+TR-014963,Richmond,San Antonio,Flatbed,,1551.7,2025-04-04,3371.99
+TR-015043,Lexington,Montgomery,Flatbed,-31640.0,477.6,2025-04-05,1141.8
+TR-015096,Baltimore,Atlanta,Reefer,,933.2,2025-04-05,1935.05
+TR-015268,Columbia,Mobile,Dry Van,,417.0,2025-04-06,955.61
+TR-015341,Richmond,Boston,Reefer,-29815.0,498.8,2025-04-07,1175.53
+TR-015464,Fort Wayne,Amarillo,Flatbed,-39954.0,1407.5,2025-04-08,3146.87
+TR-015720,Birmingham,Houston,Dry Van,,611.0,2025-04-09,1336.9
+TR-015734,Los Angeles,Bakersfield,Dry Van,,392.3,2025-04-09,904.74
+TR-015847,Houston,Hartford,Dry Van,,1637.9,2025-04-10,3187.49
+TR-015898,Bakersfield,Syracuse,Dry Van,-22409.0,2660.5,2025-04-10,4590.29
+TR-015929,Cincinnati,Bakersfield,Dry Van,,1942.7,2025-04-11,3516.37
+TR-016046,Tampa,Boston,Dry Van,-34874.0,1489.4,2025-04-11,2947.73
+TR-016216,Lexington,Chattanooga,Dry Van,,213.0,2025-04-12,560.24
+TR-016400,Salt Lake City,Hartford,Flatbed,-36738.0,2618.1,2025-04-14,1211.76
+TR-016409,Oklahoma City,Nashville,Dry Van,,760.5,2025-04-14,1548.39
+TR-016642,Corpus Christi,Birmingham,Dry Van,-33084.0,742.2,2025-04-15,1623.98
+TR-016661,Nashville,Fresno,Flatbed,-29772.0,2080.5,2025-04-15,4083.4
+TR-016758,Richmond,San Antonio,Reefer,-19415.0,1588.5,2025-04-16,3345.5
+TR-016797,Little Rock,Buffalo,Reefer,-21270.0,1070.6,2025-04-16,2409.5
+TR-016824,Madison,Green Bay,Dry Van,-47500.0,273.1,2025-04-16,676.06
+TR-017104,Cincinnati,Milwaukee,Dry Van,-32834.0,247.3,2025-04-18,622.16
+TR-017284,Tulsa,Toledo,Dry Van,,944.0,2025-04-19,1891.76
+TR-017313,Lexington,Raleigh,Dry Van,,521.6,2025-04-19,1176.92
+TR-017484,Buffalo,Los Angeles,Reefer,-13119.0,2758.2,2025-04-20,5418.11
+TR-017966,Nashville,Jacksonville,Dry Van,,369.3,2025-04-23,969.13
+TR-018065,Green Bay,Kansas City,Flatbed,-47500.0,475.4,2025-04-24,1203.67
+TR-018121,Lubbock,Jacksonville,Dry Van,,1081.5,2025-04-24,2265.03
+TR-018208,Montgomery,Hartford,Dry Van,,1151.9,2025-04-25,2390.95
+TR-018271,El Paso,Columbia,Dry Van,-36413.0,1825.3,2025-04-25,8708.21
+TR-018273,Las Vegas,Kansas City,Reefer,-31578.0,1653.2,2025-04-25,3679.08
+TR-018309,Greensboro,Boston,Dry Van,,892.0,2025-04-26,1857.32
+TR-018410,Greensboro,Phoenix,Reefer,-33900.0,2359.5,2025-04-26,4894.43
+TR-018489,Syracuse,Phoenix,Flatbed,-47500.0,2760.8,2025-04-27,5478.31
+TR-018577,El Paso,Austin,Flatbed,-36281.0,808.0,2025-04-27,1951.39
+TR-018802,Atlanta,Richmond,Dry Van,-37981.0,665.3,2025-04-29,1485.62
+TR-018832,Mobile,El Paso,Dry Van,-36369.0,1496.1,2025-04-29,3166.73
+TR-019037,Birmingham,Louisville,Dry Van,,324.6,2025-04-30,840.83
+TR-019182,Phoenix,Houston,Reefer,-39829.0,1479.5,2025-05-01,3548.35
+TR-019307,Syracuse,San Antonio,Flatbed,-32282.0,1768.5,2025-05-02,3685.32
+TR-019316,Atlanta,Salt Lake City,Flatbed,-38986.0,1745.0,2025-05-02,3927.02
+TR-019514,Chattanooga,Raleigh,Dry Van,,651.3,2025-05-03,1442.01
+TR-019520,Phoenix,Providence,Dry Van,,3187.7,2025-05-03,5889.67
+TR-019549,New York,Little Rock,Reefer,-30379.0,1288.1,2025-05-03,2907.81
+TR-019666,Lubbock,San Antonio,Dry Van,,107.0,2025-05-04,306.74
+TR-019786,New Orleans,Harrisburg,Flatbed,-31906.0,1066.7,2025-05-05,2367.97
+TR-020068,Columbia,Bakersfield,Flatbed,-31721.0,2256.9,2025-05-07,4573.65
+TR-020100,St. Louis,Austin,Dry Van,,981.8,2025-05-07,2020.59
+TR-020115,Savannah,Shreveport,Reefer,,693.4,2025-05-07,1710.72
+TR-020171,Atlanta,Raleigh,Flatbed,,590.5,2025-05-07,1385.04
+TR-020213,Lubbock,Columbia,Flatbed,,1223.4,2025-05-07,2755.37
+TR-020239,Harrisburg,Austin,Dry Van,,1687.7,2025-05-07,3396.21
+TR-020308,Bakersfield,Atlanta,Dry Van,,2042.6,2025-05-08,3826.14
+TR-020324,Raleigh,Baton Rouge,Flatbed,,1121.3,2025-05-08,2579.24
+TR-020329,Kansas City,Oklahoma City,Dry Van,,768.6,2025-05-08,1717.72
+TR-020464,Savannah,Providence,Flatbed,-39773.0,906.5,2025-05-09,2190.73
+TR-020467,Syracuse,St. Louis,Dry Van,-5000.0,884.8,2025-05-09,1695.78
+TR-020489,Detroit,Greensboro,Flatbed,-33450.0,613.3,2025-05-09,1415.65
+TR-020576,Memphis,El Paso,Flatbed,,1388.1,2025-05-10,3053.97
+TR-020577,Montgomery,Amarillo,Flatbed,-47500.0,1265.6,2025-05-10,2919.39
+TR-020645,New Orleans,Cincinnati,Reefer,,520.1,2025-05-10,1330.05
+TR-020804,Cincinnati,Hartford,Reefer,,977.7,2025-05-11,2222.69
+TR-020878,Grand Rapids,Fort Wayne,Dry Van,-34434.0,192.7,2025-05-12,489.14
+TR-020883,Reno,Memphis,Flatbed,-19389.0,1869.7,2025-05-12,14561.21
+TR-021092,Bakersfield,Columbia,Reefer,,2109.3,2025-05-13,4540.56
+TR-021162,Tampa,Columbia,Dry Van,-43938.0,557.4,2025-05-14,1358.82
+TR-021224,Hartford,Buffalo,Reefer,-13876.0,455.2,2025-05-14,1082.57
+TR-021241,Tucson,Fort Wayne,Dry Van,-37318.0,1979.8,2025-05-14,3819.18
+TR-021332,Atlanta,Hartford,Dry Van,,997.8,2025-05-15,2128.53
+TR-021400,Memphis,Mobile,Flatbed,-23480.0,330.4,2025-05-15,247.37
+TR-021521,Nashville,Montgomery,Flatbed,-36652.0,370.2,2025-05-16,980.05
+TR-021598,Dallas,Jacksonville,Dry Van,-36776.0,698.6,2025-05-17,1684.34
+TR-021804,New York,Hartford,Dry Van,,108.7,2025-05-18,304.73
+TR-021820,Baltimore,Atlanta,Dry Van,-29306.0,893.8,2025-05-18,1876.1
+TR-021865,Fresno,Green Bay,Flatbed,-44568.0,2219.6,2025-05-18,4466.95
+TR-021939,Tampa,Boston,Flatbed,-33276.0,1446.3,2025-05-19,3120.82
+TR-021944,Phoenix,Buffalo,Reefer,,2686.6,2025-05-19,5492.36
+TR-022200,Tampa,Los Angeles,Flatbed,-34769.0,2125.8,2025-05-20,4460.25
+TR-022255,Greensboro,Cincinnati,Reefer,-36485.0,314.7,2025-05-21,4445.23
+TR-022279,El Paso,Mobile,Dry Van,-33487.0,1459.9,2025-05-21,3078.24
+TR-022285,Houston,Greensboro,Dry Van,-35421.0,926.0,2025-05-21,2055.57
+TR-022423,Amarillo,San Francisco,Dry Van,-47500.0,1185.8,2025-05-22,2539.75
+TR-022459,Salt Lake City,Mobile,Dry Van,-32048.0,1632.3,2025-05-22,599.77
+TR-022491,Albuquerque,Houston,Reefer,-27722.0,1054.2,2025-05-22,2558.37
+TR-022548,Shreveport,Hartford,Dry Van,-25982.0,1445.0,2025-05-23,2847.23
+TR-022572,Hartford,Indianapolis,Dry Van,,1031.5,2025-05-23,2094.91
+TR-022599,Tampa,Indianapolis,Dry Van,-34309.0,811.1,2025-05-23,1706.88
+TR-022690,Charleston,Jacksonville,Dry Van,-29107.0,385.2,2025-05-23,941.77
+TR-023076,Tampa,Raleigh,Flatbed,-44572.0,863.2,2025-05-26,2013.65
+TR-023101,Fresno,Tucson,Dry Van,-38564.0,495.2,2025-05-26,1169.22
+TR-023250,Richmond,Cincinnati,Flatbed,-39621.0,641.2,2025-05-27,1580.4
+TR-023382,Lexington,San Antonio,Flatbed,-25307.0,1080.5,2025-05-28,2407.77
+TR-023384,Milwaukee,San Antonio,Flatbed,-30409.0,1048.9,2025-05-28,2488.07
+TR-023393,Toledo,Montgomery,Dry Van,,866.7,2025-05-28,1831.37
+TR-023403,Atlanta,San Antonio,Reefer,,944.8,2025-05-28,454.9
+TR-023426,Bakersfield,Jacksonville,Flatbed,-41712.0,2112.9,2025-05-28,4735.87
+TR-023604,Savannah,Oklahoma City,Dry Van,-36388.0,1146.0,2025-05-29,2493.11
+TR-023757,Kansas City,Mobile,Dry Van,-35374.0,641.3,2025-05-30,1448.15
+TR-023851,Grand Rapids,Tucson,Dry Van,,2000.0,2025-05-31,3890.59
+TR-023889,Amarillo,Baton Rouge,Dry Van,-42931.0,844.2,2025-05-31,1940.52
+TR-024039,Providence,Tucson,Dry Van,-19170.0,2979.5,2025-06-01,5296.08
+TR-024122,Memphis,San Antonio,Reefer,,775.9,2025-06-01,1934.0
+TR-024193,Kansas City,Grand Rapids,Dry Van,-38593.0,468.8,2025-06-01,1069.81
+TR-024392,Austin,Phoenix,Dry Van,-25630.0,1149.6,2025-06-03,2433.43
+TR-024542,Salt Lake City,Richmond,Dry Van,,2345.9,2025-06-04,4359.69
+TR-024643,New York,Memphis,Dry Van,-36687.0,1078.8,2025-06-04,2254.79
+TR-024800,Montgomery,Reno,Reefer,,2238.4,2025-06-05,4673.14
+TR-024836,Baltimore,Shreveport,Reefer,,1334.8,2025-06-05,3094.7
+TR-024985,Houston,Corpus Christi,Dry Van,-21836.0,204.8,2025-06-06,561.96
+TR-025020,Milwaukee,Dallas,Dry Van,-19644.0,767.2,2025-06-07,1608.14
+TR-025062,Houston,Tucson,Reefer,,1277.9,2025-06-07,2964.04
+TR-025356,Syracuse,Amarillo,Reefer,,1889.7,2025-06-09,4210.74
+TR-025359,Little Rock,Oklahoma City,Dry Van,-25447.0,503.3,2025-06-09,1194.13
+TR-025434,San Antonio,Los Angeles,Dry Van,-31544.0,1282.7,2025-06-09,2682.75
+TR-025451,Raleigh,Lubbock,Dry Van,,1589.3,2025-06-09,3087.95
+TR-025489,Richmond,Baton Rouge,Flatbed,-29271.0,1204.4,2025-06-10,2666.88
+TR-025490,Washington,Hartford,Dry Van,-37273.0,337.4,2025-06-10,799.09
+TR-025612,Montgomery,Tucson,Dry Van,-28873.0,1854.0,2025-06-10,3718.9
+TR-025759,Mobile,Baton Rouge,Flatbed,-28169.0,332.5,2025-06-11,931.46
+TR-026027,Charleston,Baton Rouge,Dry Van,-47500.0,934.9,2025-06-13,2107.18
+TR-026107,Philadelphia,Baton Rouge,Dry Van,-47500.0,1452.6,2025-06-14,3087.43
+TR-026143,Atlanta,Little Rock,Dry Van,,416.9,2025-06-14,984.04
+TR-026156,Fort Wayne,Charleston,Dry Van,,693.4,2025-06-14,1478.18
+TR-026411,Richmond,Albany,Dry Van,-25445.0,623.0,2025-06-16,1294.37
+TR-026442,Providence,Boston,Dry Van,-23092.0,186.3,2025-06-16,477.7
+TR-026455,Fresno,Oklahoma City,Dry Van,,1435.9,2025-06-16,2858.55
+TR-026499,Fort Wayne,Syracuse,Reefer,-35131.0,528.0,2025-06-16,1303.39
+TR-026525,Houston,Reno,Reefer,,1760.4,2025-06-16,4213.62
+TR-026665,Mobile,San Antonio,Reefer,,736.0,2025-06-17,1922.85
+TR-026743,Shreveport,Mobile,Reefer,,300.6,2025-06-18,911.28
+TR-026897,Dayton,Tucson,Dry Van,,1918.4,2025-06-19,3641.23
+TR-026962,Dayton,New York,Dry Van,,781.6,2025-06-19,1695.67
+TR-027002,Dayton,Corpus Christi,Dry Van,-19508.0,1163.5,2025-06-19,2428.78
+TR-027025,Baltimore,Houston,Dry Van,,1619.6,2025-06-19,3299.43
+TR-027034,Charleston,Phoenix,Flatbed,-23683.0,2566.4,2025-06-19,5498.89
+TR-027419,Kansas City,Richmond,Dry Van,,924.6,2025-06-22,1896.63
+TR-027507,Charleston,Detroit,Dry Van,-28366.0,827.6,2025-06-22,1763.56
+TR-027525,Philadelphia,Tampa,Dry Van,-31558.0,1301.7,2025-06-22,2640.79
+TR-027556,Atlanta,Fort Wayne,Reefer,,546.8,2025-06-23,1401.87
+TR-027642,Jacksonville,Providence,Dry Van,,1081.9,2025-06-23,2251.49
+TR-027667,Green Bay,Baton Rouge,Reefer,-38757.0,1189.1,2025-06-23,2926.59
+TR-027696,Shreveport,Nashville,Flatbed,,370.0,2025-06-23,1080.4
+TR-027738,Providence,Houston,Dry Van,,1760.0,2025-06-24,3605.4
+TR-027752,Columbia,Lexington,Dry Van,-23892.0,225.6,2025-06-24,579.66
+TR-027913,El Paso,Charleston,Reefer,,2087.3,2025-06-25,4794.29
+TR-027922,Louisville,Tulsa,Flatbed,-38386.0,561.9,2025-06-25,1540.07
+TR-027945,Oklahoma City,Nashville,Dry Van,-29838.0,773.3,2025-06-25,1772.02
+TR-027952,Providence,Green Bay,Dry Van,,1239.1,2025-06-25,2480.32
+TR-027978,Chattanooga,Albany,Reefer,,1246.0,2025-06-25,2878.13
+TR-028025,Chattanooga,Raleigh,Reefer,-30260.0,654.1,2025-06-25,1647.43
+TR-028076,Indianapolis,Philadelphia,Dry Van,,994.5,2025-06-26,2054.58
+TR-028187,Boston,Greensboro,Dry Van,-21866.0,907.2,2025-06-26,1862.85
+TR-028222,Reno,Atlanta,Reefer,-44426.0,2164.9,2025-06-27,5095.24
+TR-028266,Los Angeles,Reno,Flatbed,,903.9,2025-06-27,2145.22
+TR-028366,Milwaukee,Los Angeles,Reefer,,2038.5,2025-06-28,4913.91
+TR-028415,Lexington,San Francisco,Dry Van,,2456.2,2025-06-28,4963.9
+TR-028428,Atlanta,Syracuse,Dry Van,,882.6,2025-06-28,1861.56
+TR-028441,Albuquerque,Indianapolis,Reefer,-21586.0,1373.7,2025-06-28,3186.06
+TR-028491,Charleston,Amarillo,Dry Van,-36574.0,1672.0,2025-06-28,3517.57
+TR-028520,Los Angeles,Madison,Dry Van,,2062.3,2025-06-29,3988.32
+TR-028546,Grand Rapids,Kansas City,Dry Van,,456.8,2025-06-29,1051.2
+TR-028707,Little Rock,Fort Wayne,Dry Van,,706.7,2025-06-30,1573.48
+TR-028878,Nashville,Fort Wayne,Reefer,-47500.0,518.5,2025-07-01,1328.65
+TR-028996,Amarillo,Greensboro,Flatbed,,1440.3,2025-07-02,1156.87
+TR-029036,Jacksonville,Boston,Flatbed,-44300.0,1169.0,2025-07-02,2570.02
+TR-029121,Memphis,Tulsa,Dry Van,-12836.0,397.1,2025-07-03,945.76
+TR-029229,Columbia,Tucson,Dry Van,,2022.8,2025-07-03,4089.85
+TR-029359,Nashville,Phoenix,Reefer,-34978.0,1971.6,2025-07-04,4325.3
+TR-029404,Kansas City,Hartford,Dry Van,,1203.2,2025-07-04,2465.5
+TR-029417,Fresno,Bakersfield,Dry Van,-33033.0,221.9,2025-07-04,564.78
+TR-029488,Oklahoma City,Buffalo,Flatbed,-34904.0,1516.8,2025-07-05,3257.36
+TR-029491,Madison,Phoenix,Dry Van,,1988.9,2025-07-05,3670.72
+TR-029876,El Paso,Austin,Dry Van,-33098.0,803.7,2025-07-07,1759.78
+TR-029899,Richmond,Buffalo,Dry Van,-27024.0,338.3,2025-07-07,762.97
+TR-030039,Bakersfield,Columbia,Dry Van,,2200.0,2025-07-08,4506.2
+TR-030076,Syracuse,Phoenix,Dry Van,-19105.0,2777.0,2025-07-08,4797.89
+TR-030091,Kansas City,Lexington,Reefer,,449.9,2025-07-09,1213.49
+TR-030177,Providence,Greensboro,Flatbed,,854.0,2025-07-09,2032.0
+TR-030181,Kansas City,Dayton,Dry Van,,361.1,2025-07-09,823.5
+TR-030238,Jacksonville,Phoenix,Flatbed,,2164.2,2025-07-09,4379.17
+TR-030358,Tampa,Oklahoma City,Reefer,,863.9,2025-07-10,2185.23
+TR-030386,Washington,Baltimore,Dry Van,-25580.0,303.4,2025-07-10,736.1
+TR-030429,Greensboro,Fort Wayne,Dry Van,,481.4,2025-07-11,1076.83
+TR-030516,Milwaukee,Fort Wayne,Dry Van,-35457.0,256.8,2025-07-11,648.69
+TR-030686,Dayton,Phoenix,Dry Van,-44754.0,2144.9,2025-07-12,4186.0
+TR-030687,Reno,Amarillo,Dry Van,,1077.7,2025-07-12,2203.03
+TR-030798,Madison,Lexington,Reefer,,502.1,2025-07-13,1255.88
+TR-030916,Chattanooga,Los Angeles,Dry Van,-22027.0,2003.4,2025-07-13,3775.64
+TR-030940,Harrisburg,Dayton,Dry Van,-26457.0,482.9,2025-07-14,1052.89
+TR-031051,Columbia,Lexington,Flatbed,-36273.0,236.9,2025-07-14,646.7
+TR-031054,Baton Rouge,Oklahoma City,Dry Van,,432.6,2025-07-14,1021.92
+TR-031091,Syracuse,Greensboro,Dry Van,,681.0,2025-07-15,1468.29
+TR-031218,Little Rock,Tucson,Dry Van,,1474.2,2025-07-15,2911.96
+TR-031258,Philadelphia,Dayton,Reefer,,799.8,2025-07-16,1820.91
+TR-031385,Phoenix,Montgomery,Dry Van,,2045.9,2025-07-17,4256.96
+TR-031459,Atlanta,Madison,Dry Van,-15977.0,608.2,2025-07-17,1306.37
+TR-031759,Toledo,Tulsa,Reefer,,971.8,2025-07-19,2383.37
+TR-031789,San Antonio,Oklahoma City,Dry Van,,216.3,2025-07-19,607.91
+TR-031973,Oklahoma City,Phoenix,Dry Van,,1225.8,2025-07-20,2415.19
+TR-032010,Memphis,Green Bay,Dry Van,,726.4,2025-07-21,1503.47
+TR-032086,Toledo,Grand Rapids,Dry Van,,175.0,2025-07-21,459.81
+TR-032159,Reno,New York,Reefer,,2750.1,2025-07-22,5289.24
+TR-032169,Cincinnati,Lexington,Flatbed,-31390.0,128.8,2025-07-22,379.37
+TR-032303,Hartford,Phoenix,Dry Van,,3016.5,2025-07-23,5802.22
+TR-032597,Indianapolis,Tucson,Reefer,-35533.0,1715.2,2025-07-24,3883.12
+TR-032638,Boston,Shreveport,Flatbed,-27591.0,1597.4,2025-07-25,3347.59
+TR-032723,Dallas,Syracuse,Dry Van,,1431.6,2025-07-25,2761.01
+TR-032858,Fresno,Fort Wayne,Dry Van,-22972.0,2286.0,2025-07-26,3998.84
+TR-032952,Lexington,Baltimore,Dry Van,-36359.0,768.1,2025-07-27,1572.85
+TR-033269,Atlanta,Hartford,Dry Van,,995.2,2025-07-29,2058.58
+TR-033304,St. Louis,Memphis,Dry Van,,254.1,2025-07-29,631.69
+TR-033532,Montgomery,Hartford,Reefer,-32720.0,1147.2,2025-07-30,2597.84
+TR-033613,El Paso,Grand Rapids,Reefer,,1713.5,2025-07-31,3726.52
+TR-033814,Oklahoma City,Cincinnati,Dry Van,-40881.0,888.1,2025-08-01,1907.25
+TR-033848,Green Bay,San Antonio,Dry Van,,1416.0,2025-08-01,2852.82
+TR-034039,Tucson,Nashville,Flatbed,,1732.1,2025-08-03,3689.84
+TR-034218,Milwaukee,San Antonio,Reefer,,1077.3,2025-08-04,2453.31
+TR-034283,Bakersfield,Oklahoma City,Dry Van,-47500.0,1241.0,2025-08-04,2485.16
+TR-034315,Houston,Greensboro,Dry Van,,904.4,2025-08-04,1820.23
+TR-034435,Reno,Jacksonville,Dry Van,,2257.1,2025-08-05,4163.41
+TR-034562,Milwaukee,El Paso,Reefer,,1483.6,2025-08-06,3204.39
+TR-034763,San Antonio,Lexington,Reefer,,1096.4,2025-08-07,2485.18
+TR-034876,Memphis,Indianapolis,Flatbed,-24191.0,258.6,2025-08-08,683.22
+TR-035082,Grand Rapids,Milwaukee,Reefer,,359.0,2025-08-09,908.2
+TR-035159,San Francisco,Memphis,Reefer,,2128.6,2025-08-10,4328.43
+TR-035219,Milwaukee,Memphis,Dry Van,,339.0,2025-08-10,791.45
+TR-035246,Raleigh,El Paso,Dry Van,,2209.7,2025-08-10,4277.12
+TR-035711,Lubbock,Little Rock,Dry Van,,687.2,2025-08-14,1533.45
+TR-035712,Salt Lake City,Montgomery,Flatbed,-33705.0,1855.9,2025-08-14,3932.57
+TR-035770,Birmingham,Columbia,Reefer,-28521.0,269.6,2025-08-14,754.24
+TR-035925,Bakersfield,Fort Wayne,Dry Van,,2088.4,2025-08-15,3644.74
+TR-035946,Indianapolis,Shreveport,Reefer,-23199.0,530.3,2025-08-15,1323.9
+TR-036000,Amarillo,Birmingham,Flatbed,-40080.0,1186.7,2025-08-15,2725.03
+TR-036119,Raleigh,Buffalo,Dry Van,,527.8,2025-08-16,1069.59
+TR-036207,Jacksonville,Cincinnati,Dry Van,,445.0,2025-08-17,979.98
+TR-036258,Toledo,Corpus Christi,Dry Van,,1316.4,2025-08-17,2393.67
+TR-036334,Detroit,Fort Wayne,Flatbed,,206.5,2025-08-18,530.61
+TR-036458,Shreveport,El Paso,Reefer,-23331.0,1223.8,2025-08-18,2763.16
+TR-036594,Houston,Richmond,Dry Van,-26362.0,1324.8,2025-08-19,2571.46
+TR-036596,Reno,Boston,Dry Van,-16901.0,2978.9,2025-08-19,5055.89
+TR-036646,Richmond,Mobile,Reefer,,921.9,2025-08-20,2259.87
+TR-036769,Milwaukee,Fort Wayne,Flatbed,-33494.0,252.0,2025-08-20,660.26
+TR-036808,Raleigh,New York,Dry Van,,476.9,2025-08-21,1004.87
+TR-037228,Charleston,Tampa,Dry Van,,700.4,2025-08-23,1468.95
+TR-037285,Greensboro,Detroit,Dry Van,-31453.0,646.4,2025-08-24,1306.66
+TR-037319,Louisville,Milwaukee,Dry Van,,214.1,2025-08-24,525.2
+TR-037368,Grand Rapids,Hartford,Dry Van,,917.3,2025-08-24,1718.36
+TR-037387,Milwaukee,Nashville,Reefer,-31268.0,360.5,2025-08-24,928.46
+TR-037400,Fresno,Fort Wayne,Reefer,,2261.8,2025-08-25,4567.92
+TR-037406,Los Angeles,Syracuse,Flatbed,-30378.0,2818.5,2025-08-25,5126.65
+TR-037610,Shreveport,Buffalo,Dry Van,-26020.0,1173.5,2025-08-26,2247.78
+TR-037709,Charleston,Corpus Christi,Reefer,,1245.0,2025-08-27,2761.5
+TR-037895,Detroit,Jacksonville,Flatbed,,938.3,2025-08-28,1942.6
+TR-037982,Richmond,Nashville,Flatbed,,769.8,2025-08-28,1752.92
+TR-037992,Raleigh,Salt Lake City,Flatbed,,2265.1,2025-08-28,4638.51
+TR-038248,Memphis,Providence,Dry Van,,1320.8,2025-08-30,2568.36
+TR-038299,Detroit,Charleston,Dry Van,,816.3,2025-08-30,1579.71
+TR-038525,San Antonio,Los Angeles,Dry Van,-30839.0,1283.6,2025-09-01,2493.1
+TR-038574,Cincinnati,Charleston,Flatbed,,533.8,2025-09-01,1300.57
+TR-038806,Las Vegas,Mobile,Reefer,-39242.0,1878.9,2025-09-03,4243.19
+TR-038923,Lexington,Buffalo,Dry Van,,569.6,2025-09-03,1228.28
+TR-039042,Cincinnati,Oklahoma City,Dry Van,-32397.0,896.6,2025-09-04,1993.26
+TR-039082,Raleigh,Baton Rouge,Dry Van,-20180.0,1134.0,2025-09-04,2227.63
+TR-039098,Oklahoma City,St. Louis,Reefer,-24397.0,802.7,2025-09-05,1898.24
+TR-039126,Phoenix,Cincinnati,Dry Van,-31560.0,2077.8,2025-09-05,3915.16
+TR-039229,Savannah,Phoenix,Flatbed,-38535.0,2385.7,2025-09-05,4859.34
+TR-039349,Grand Rapids,Madison,Flatbed,-23983.0,272.3,2025-09-06,669.86
+TR-039403,Memphis,Milwaukee,Dry Van,,339.5,2025-09-06,823.14
+TR-039514,Cincinnati,Green Bay,Flatbed,-33699.0,593.2,2025-09-07,3509.58
+TR-039628,Green Bay,San Antonio,Dry Van,,1419.1,2025-09-08,2589.09
+TR-039640,Jacksonville,Green Bay,Dry Van,,1023.1,2025-09-08,1984.86
+TR-039690,Baton Rouge,Hartford,Flatbed,,1553.3,2025-09-08,3059.64
+TR-039711,Fresno,Columbia,Reefer,,2440.4,2025-09-08,5057.26
+TR-039725,Charleston,Mobile,Dry Van,,636.9,2025-09-08,1357.32
+TR-039900,Birmingham,Mobile,Reefer,,194.5,2025-09-09,587.37
+TR-039920,Shreveport,Fort Wayne,Dry Van,-30943.0,859.5,2025-09-10,1834.95
+TR-040133,Lexington,Memphis,Flatbed,,331.1,2025-09-11,880.53
+TR-040231,Mobile,Nashville,Dry Van,,309.1,2025-09-12,767.78
+TR-040272,Fort Wayne,Nashville,Reefer,-31212.0,532.0,2025-09-12,1328.03
+TR-040288,El Paso,Columbia,Dry Van,,1818.2,2025-09-12,3561.78
+TR-040405,San Antonio,Los Angeles,Dry Van,,1317.4,2025-09-13,2614.48
+TR-040493,Mobile,New York,Reefer,-24471.0,1180.9,2025-09-13,2520.81
+TR-040551,Lubbock,Indianapolis,Reefer,,1000.7,2025-09-14,2372.35
+TR-040555,Kansas City,Tucson,Dry Van,-45221.0,1644.8,2025-09-14,3184.99
+TR-040581,Hartford,Raleigh,Dry Van,,484.5,2025-09-14,1036.14
+TR-040590,San Antonio,Fort Wayne,Flatbed,,1300.2,2025-09-14,2904.58
+TR-040777,Tucson,Harrisburg,Dry Van,,2377.9,2025-09-15,4476.59
+TR-040782,Milwaukee,Richmond,Flatbed,-25982.0,742.5,2025-09-15,1644.06
+TR-040900,Bakersfield,Hartford,Reefer,-19750.0,2941.1,2025-09-16,5703.47
+TR-040952,Amarillo,Jacksonville,Dry Van,,1361.5,2025-09-16,2638.03
+TR-040958,Kansas City,Albany,Dry Van,-38068.0,1253.8,2025-09-16,2442.86
+TR-041041,El Paso,Detroit,Flatbed,,1838.1,2025-09-17,3600.79
+TR-041097,Hartford,Bakersfield,Dry Van,,2900.1,2025-09-17,5317.19
+TR-041107,Milwaukee,St. Louis,Dry Van,-31935.0,155.9,2025-09-17,414.0
+TR-041108,Chattanooga,Bakersfield,Dry Van,,1961.7,2025-09-17,3889.04
+TR-041157,Kansas City,Richmond,Flatbed,-27674.0,909.0,2025-09-18,2032.48
+TR-041185,Phoenix,Richmond,Dry Van,-38340.0,2787.3,2025-09-18,5298.62
+TR-041292,Kansas City,Memphis,Dry Van,-24867.0,346.5,2025-09-18,836.28
+TR-041379,El Paso,Fresno,Reefer,,642.1,2025-09-19,1566.34
+TR-041393,Philadelphia,Toledo,Dry Van,,747.4,2025-09-19,1493.8
+TR-041473,Phoenix,Tucson,Reefer,-44395.0,280.6,2025-09-20,817.29
+TR-041525,Bakersfield,Harrisburg,Dry Van,,2537.6,2025-09-20,4674.14
+TR-041616,Hartford,Amarillo,Dry Van,,2088.2,2025-09-20,4005.68
+TR-041638,Cincinnati,Bakersfield,Dry Van,-21194.0,1957.1,2025-09-21,3480.52
+TR-041658,Nashville,Lubbock,Dry Van,,919.3,2025-09-21,1971.85
+TR-041822,Baton Rouge,Chattanooga,Reefer,-29209.0,554.8,2025-09-22,1378.44
+TR-041894,Corpus Christi,New York,Reefer,-25616.0,1698.8,2025-09-22,3656.53
+TR-041966,Oklahoma City,Houston,Dry Van,,288.5,2025-09-23,724.44
+TR-041995,Cincinnati,Chattanooga,Dry Van,-24646.0,167.9,2025-09-23,435.27
+TR-042186,Los Angeles,Albany,Dry Van,-25804.0,3161.7,2025-09-24,5692.34
+TR-042353,Oklahoma City,Louisville,Dry Van,,877.6,2025-09-25,1867.63
+TR-042373,Austin,St. Louis,Dry Van,,981.8,2025-09-25,2118.79
+TR-042400,Shreveport,Jacksonville,Flatbed,,551.8,2025-09-25,1316.62
+TR-042440,Oklahoma City,Hartford,Flatbed,,1858.8,2025-09-26,4225.65
+TR-042628,Toledo,Indianapolis,Dry Van,,397.3,2025-09-27,891.87
+TR-042966,Chattanooga,Madison,Dry Van,,560.6,2025-09-29,1250.51
+TR-043407,El Paso,Hartford,Reefer,-34903.0,2499.4,2025-10-02,5196.65
+TR-043437,San Francisco,Tucson,Reefer,,690.9,2025-10-02,1595.86
+TR-043459,Fort Wayne,Savannah,Reefer,-34863.0,645.9,2025-10-02,1530.92
+TR-043492,Tucson,Tampa,Dry Van,,1880.5,2025-10-03,3806.59
+TR-043501,San Antonio,Grand Rapids,Flatbed,,1374.7,2025-10-03,2864.16
+TR-043577,Tulsa,Bakersfield,Flatbed,,1497.0,2025-10-03,3245.38
+TR-043598,San Antonio,Savannah,Dry Van,-35282.0,1129.1,2025-10-03,2373.1
+TR-043605,Austin,Bakersfield,Flatbed,,1213.8,2025-10-03,2734.86
+TR-043752,Chattanooga,Memphis,Flatbed,-24412.0,166.0,2025-10-04,475.85
+TR-043818,Mobile,Chattanooga,Reefer,-32569.0,314.3,2025-10-05,868.53
+TR-043824,Atlanta,Columbia,Flatbed,-39325.0,225.0,2025-10-05,646.74
+TR-043855,Houston,Los Angeles,Reefer,,1554.5,2025-10-05,3402.93
+TR-043864,Baltimore,Los Angeles,Flatbed,,3053.3,2025-10-05,5800.91
+TR-043941,Fort Wayne,Phoenix,Reefer,-27654.0,2201.7,2025-10-06,4468.77
+TR-044041,Fort Wayne,Tulsa,Dry Van,-41272.0,893.1,2025-10-06,1856.42
+TR-044065,Raleigh,Greensboro,Flatbed,-19060.0,360.7,2025-10-06,882.45
+TR-044271,Columbia,Kansas City,Reefer,-21645.0,652.1,2025-10-08,313.15
+TR-044289,Milwaukee,Buffalo,Dry Van,,646.7,2025-10-08,1318.04
+TR-044379,San Antonio,Austin,Dry Van,-26959.0,86.8,2025-10-08,257.52
+TR-044382,Reno,Amarillo,Dry Van,-20894.0,1047.3,2025-10-08,1996.66
+TR-044441,Kansas City,Mobile,Reefer,-26628.0,662.6,2025-10-09,1585.9
+TR-044562,Toledo,Baltimore,Dry Van,,836.5,2025-10-09,1776.94
+TR-044701,Madison,Charleston,Dry Van,-23606.0,877.8,2025-10-10,1747.88
+TR-044850,Mobile,Los Angeles,Dry Van,-39085.0,1994.0,2025-10-11,4011.46
+TR-045142,Los Angeles,Bakersfield,Dry Van,-39628.0,395.0,2025-10-13,949.32
+TR-045150,Syracuse,Phoenix,Dry Van,,2729.1,2025-10-13,4872.9
+TR-045197,Tulsa,Shreveport,Reefer,,207.9,2025-10-14,603.72
+TR-045257,Hartford,Atlanta,Dry Van,,985.0,2025-10-14,1985.13
+TR-045295,Chattanooga,Syracuse,Dry Van,,891.0,2025-10-14,1705.04
+TR-045410,Lexington,Jacksonville,Reefer,-28773.0,411.2,2025-10-15,1089.43
+TR-045421,Kansas City,Bakersfield,Flatbed,,1685.1,2025-10-15,3563.89
+TR-045631,Kansas City,Baton Rouge,Flatbed,-22295.0,745.3,2025-10-16,1698.24
+TR-045636,New York,Phoenix,Dry Van,,2882.9,2025-10-16,5322.9
+TR-045673,Corpus Christi,Tucson,Dry Van,,1261.6,2025-10-17,2696.52
+TR-045763,Grand Rapids,El Paso,Flatbed,,1680.8,2025-10-17,3517.71
+TR-045835,Baton Rouge,Cincinnati,Dry Van,,693.9,2025-10-18,1631.71
+TR-045865,Washington,Columbia,Dry Van,,537.6,2025-10-18,1140.72
+TR-045913,Corpus Christi,Kansas City,Dry Van,-38106.0,959.8,2025-10-18,2001.86
+TR-045981,Indianapolis,Reno,Dry Van,-26959.0,1860.0,2025-10-18,3447.98
+TR-046127,Raleigh,Baton Rouge,Flatbed,-23865.0,1065.5,2025-10-19,2282.79
+TR-046198,Tampa,Memphis,Reefer,-27695.0,621.8,2025-10-20,1529.35
+TR-046286,Savannah,Montgomery,Flatbed,,338.8,2025-10-20,906.58
+TR-046485,Albany,Kansas City,Reefer,-36959.0,1257.8,2025-10-22,2760.03
+TR-046506,Albuquerque,Albany,Reefer,-26380.0,2460.4,2025-10-22,4995.47
+TR-046511,Lexington,Milwaukee,Dry Van,-41218.0,305.9,2025-10-22,780.71
+TR-046567,Indianapolis,Boston,Flatbed,,1266.8,2025-10-22,2614.42
+TR-046686,Birmingham,Nashville,Dry Van,,197.2,2025-10-23,546.54
+TR-046774,Bakersfield,Syracuse,Flatbed,,2586.1,2025-10-24,5267.14
+TR-046819,Fort Wayne,Baton Rouge,Reefer,,1019.9,2025-10-24,2496.4
+TR-046929,New Orleans,Fort Wayne,Flatbed,-32790.0,832.9,2025-10-25,1934.56
+TR-046945,Fresno,Atlanta,Dry Van,-25999.0,2179.5,2025-10-25,4059.09
+TR-046965,Greensboro,Raleigh,Flatbed,-26533.0,356.6,2025-10-25,876.75
+TR-047041,Birmingham,Montgomery,Flatbed,,204.0,2025-10-25,550.15
+TR-047109,Mobile,Chattanooga,Dry Van,,302.6,2025-10-26,750.84
+TR-047405,Baton Rouge,Memphis,Dry Van,-24142.0,468.7,2025-10-28,1077.64
+TR-047432,Phoenix,Chattanooga,Flatbed,-35617.0,1978.6,2025-10-28,4295.45
+TR-047452,Milwaukee,Mobile,Reefer,,623.3,2025-10-28,1540.06
+TR-047474,Philadelphia,Columbia,Flatbed,,774.0,2025-10-28,1745.58
+TR-047479,Montgomery,Phoenix,Dry Van,,2101.8,2025-10-28,4115.49
+TR-047583,Reno,Milwaukee,Flatbed,,1852.6,2025-10-29,3789.3
+TR-047701,Kansas City,Shreveport,Dry Van,,570.8,2025-10-30,1262.99
+TR-047736,Houston,Reno,Reefer,-43951.0,1689.1,2025-10-30,3933.12
+TR-047809,Cincinnati,Baltimore,Dry Van,,908.7,2025-10-30,1819.36
+TR-047851,Shreveport,Cincinnati,Dry Van,-28144.0,538.3,2025-10-31,1191.61
+TR-047869,Hartford,Dayton,Flatbed,-36262.0,835.6,2025-10-31,1892.15

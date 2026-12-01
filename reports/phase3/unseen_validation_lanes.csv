@@ -1,0 +1,737 @@
+pickup,delivery
+Charlotte,San Antonio
+Louisville,Jackson
+San Diego,Columbia
+Albany,Knoxville
+Charleston,Allentown
+New York,Allentown
+Knoxville,Philadelphia
+Knoxville,Shreveport
+Philadelphia,Jackson
+Norfolk,Toledo
+El Paso,Allentown
+Allentown,Phoenix
+Chicago,New York
+Montgomery,Laredo
+Jackson,New York
+Allentown,Oklahoma City
+Fresno,Knoxville
+Charlotte,Philadelphia
+Chicago,Birmingham
+Jackson,Birmingham
+Savannah,Chicago
+Syracuse,Norfolk
+Kansas City,Charlotte
+Laredo,Indianapolis
+San Francisco,Allentown
+Chicago,Kansas City
+Albuquerque,San Diego
+Knoxville,Tulsa
+Buffalo,Charlotte
+Knoxville,Grand Rapids
+Allentown,El Paso
+Charlotte,Lubbock
+Laredo,Jacksonville
+Raleigh,Norfolk
+Lexington,Laredo
+Fort Wayne,Jackson
+Reno,Knoxville
+Chicago,Hartford
+Allentown,Las Vegas
+Salt Lake City,Laredo
+Laredo,Greensboro
+Allentown,Madison
+Charlotte,Baton Rouge
+Charlotte,Louisville
+New Orleans,Charlotte
+Charlotte,Grand Rapids
+Indianapolis,San Diego
+Allentown,Cincinnati
+San Diego,Mobile
+San Diego,Tampa
+Jackson,Phoenix
+Atlanta,Laredo
+Memphis,Allentown
+Baltimore,Norfolk
+Mobile,Norfolk
+Charleston,Chicago
+San Diego,Charleston
+New York,Chicago
+Chicago,Houston
+Norfolk,Phoenix
+El Paso,Chicago
+Chattanooga,Norfolk
+Knoxville,Harrisburg
+Norfolk,Oklahoma City
+Laredo,Nashville
+Phoenix,Jackson
+Charlotte,Providence
+Syracuse,Charlotte
+Jackson,El Paso
+Grand Rapids,Charlotte
+Laredo,Albany
+Norfolk,Green Bay
+Oklahoma City,Charlotte
+Baton Rouge,Allentown
+Laredo,Shreveport
+Allentown,Albany
+Richmond,Jackson
+Raleigh,Charlotte
+Knoxville,Reno
+Norfolk,El Paso
+Allentown,New Orleans
+San Diego,Albuquerque
+Knoxville,Corpus Christi
+Columbia,Charlotte
+Laredo,Tucson
+Norfolk,Las Vegas
+Norfolk,Madison
+Los Angeles,Charlotte
+Knoxville,Amarillo
+San Antonio,San Diego
+Norfolk,Cincinnati
+Houston,Knoxville
+Reno,Norfolk
+Laredo,Buffalo
+Memphis,Chicago
+Laredo,Milwaukee
+Allentown,Los Angeles
+Hartford,San Diego
+Corpus Christi,Knoxville
+Albany,Charlotte
+Allentown,Austin
+Austin,Knoxville
+Knoxville,Mobile
+Knoxville,Tampa
+Knoxville,Bakersfield
+Savannah,San Diego
+Jackson,New Orleans
+Lubbock,Chicago
+Kansas City,Jackson
+Fresno,Charlotte
+Mobile,Laredo
+Buffalo,Jackson
+Allentown,Richmond
+Allentown,Memphis
+Greensboro,San Diego
+Laredo,Columbia
+San Diego,Phoenix
+Milwaukee,San Diego
+Baton Rouge,Norfolk
+Chicago,San Antonio
+Charleston,Laredo
+Toledo,Chicago
+Knoxville,Salt Lake City
+Allentown,Montgomery
+Montgomery,Knoxville
+New York,Laredo
+Albuquerque,Allentown
+Green Bay,Chicago
+Reno,Charlotte
+Louisville,Madison
+Knoxville,Toledo
+Charlotte,Kansas City
+Knoxville,Fort Wayne
+Norfolk,Los Angeles
+Tulsa,Chicago
+Norfolk,Austin
+Knoxville,Raleigh
+Houston,Norfolk
+Indianapolis,Allentown
+Chicago,Philadelphia
+San Francisco,Laredo
+Charlotte,Fort Wayne
+Knoxville,Fresno
+Syracuse,Jackson
+Laredo,Amarillo
+Cincinnati,San Diego
+Jackson,Memphis
+Norfolk,Atlanta
+Corpus Christi,Norfolk
+Grand Rapids,Jackson
+Knoxville,Chattanooga
+Amarillo,San Diego
+Knoxville,Little Rock
+Charlotte,Fresno
+Jackson,Lubbock
+Norfolk,Richmond
+Norfolk,Memphis
+Chicago,Lexington
+Laredo,Mobile
+Laredo,Tampa
+Chicago,Tulsa
+Columbia,Jackson
+Chicago,Baton Rouge
+Memphis,Laredo
+San Francisco,Dallas
+Chicago,Grand Rapids
+Jackson,Baton Rouge
+Jackson,Louisville
+Laredo,Bakersfield
+Bakersfield,San Diego
+Los Angeles,Jackson
+Dallas,Knoxville
+Allentown,Detroit
+Laredo,Charleston
+Norfolk,Montgomery
+Mobile,Jackson
+Las Vegas,Savannah
+Laredo,Dayton
+Boston,Allentown
+Providence,Chicago
+Memphis,San Diego
+Madison,Detroit
+Tucson,Chicago
+Albany,Jackson
+Knoxville,Oklahoma City
+Chattanooga,Jackson
+Houston,Charlotte
+San Diego,New Orleans
+San Antonio,Allentown
+Baton Rouge,Laredo
+Little Rock,Allentown
+Indianapolis,Chicago
+Allentown,St. Louis
+Laredo,Albuquerque
+Lubbock,San Diego
+Hartford,Allentown
+Knoxville,Indianapolis
+Fresno,Jackson
+Jackson,Harrisburg
+Lexington,Norfolk
+San Diego,Austin
+Knoxville,Cincinnati
+Richmond,Chicago
+Toledo,San Diego
+Tulsa,Laredo
+Allentown,New York
+Charlotte,Jacksonville
+Atlanta,Norfolk
+Green Bay,San Diego
+Laredo,Chattanooga
+San Diego,Atlanta
+Norfolk,Detroit
+Jacksonville,Knoxville
+Laredo,Little Rock
+Tampa,Allentown
+Charlotte,Greensboro
+Montgomery,Charlotte
+Laredo,Savannah
+Chicago,Amarillo
+Boston,Chicago
+Milwaukee,Allentown
+San Diego,Richmond
+San Diego,Memphis
+Knoxville,Nashville
+San Antonio,Chicago
+Little Rock,Chicago
+Philadelphia,San Diego
+San Diego,Montgomery
+Allentown,Hartford
+Knoxville,Albany
+Charleston,Knoxville
+Laredo,Phoenix
+New York,Knoxville
+Laredo,Oklahoma City
+Charlotte,Nashville
+Salt Lake City,Charlotte
+El Paso,Knoxville
+San Diego,Dallas
+Cincinnati,Allentown
+Charlotte,Albany
+Nashville,Jackson
+Hartford,Norfolk
+Allentown,Baltimore
+Knoxville,Tucson
+Atlanta,Charlotte
+Charlotte,Shreveport
+Amarillo,Allentown
+Harrisburg,Charlotte
+Fort Wayne,San Diego
+Laredo,El Paso
+Norfolk,New York
+Knoxville,Los Angeles
+Jackson,Kansas City
+Indianapolis,Laredo
+Chicago,Salt Lake City
+Providence,San Diego
+Greensboro,Chicago
+New Orleans,Chicago
+Dallas,Charlotte
+Charlotte,Tucson
+Tucson,San Diego
+Norfolk,Birmingham
+Tampa,Chicago
+Savannah,Norfolk
+Charlotte,Lexington
+Laredo,Madison
+Knoxville,Milwaukee
+Houston,Jackson
+Chicago,Toledo
+Laredo,Cincinnati
+Milwaukee,Chicago
+Jackson,Hartford
+Charlotte,Los Angeles
+Jacksonville,Norfolk
+Chicago,Fort Wayne
+Jackson,Fort Wayne
+Charlotte,Buffalo
+Charlotte,Milwaukee
+Chicago,Syracuse
+Chicago,Raleigh
+Chicago,Fresno
+San Diego,Washington
+Phoenix,San Diego
+Grand Rapids,Chicago
+Jackson,Houston
+Knoxville,Columbia
+Oklahoma City,Chicago
+Chicago,Chattanooga
+Charleston,Norfolk
+Knoxville,Montgomery
+Madison,Norfolk
+Cincinnati,Chicago
+Richmond,San Diego
+Lubbock,Allentown
+New York,Norfolk
+Lubbock,Knoxville
+Boston,Laredo
+El Paso,Norfolk
+Charlotte,Columbia
+San Diego,St. Louis
+Amarillo,Chicago
+Laredo,New Orleans
+Montgomery,Jackson
+San Antonio,Laredo
+Little Rock,Laredo
+Los Angeles,Chicago
+Savannah,Austin
+Toledo,Allentown
+Jacksonville,Charlotte
+Charlotte,Reno
+Hartford,Laredo
+Green Bay,Allentown
+Bakersfield,Chicago
+Albany,Chicago
+Chicago,Oklahoma City
+Little Rock,San Diego
+Baltimore,Charlotte
+Austin,Charlotte
+Laredo,Los Angeles
+Mobile,Charlotte
+Charlotte,Corpus Christi
+Laredo,Austin
+Allentown,San Antonio
+Chicago,Green Bay
+Lexington,Jackson
+Tulsa,Knoxville
+Savannah,Laredo
+Charlotte,Amarillo
+San Diego,Birmingham
+Laredo,Atlanta
+Charleston,Charlotte
+Jackson,Boston
+Kansas City,San Diego
+Memphis,Norfolk
+New York,Charlotte
+Philadelphia,Allentown
+Fresno,Chicago
+Buffalo,San Diego
+San Diego,Kansas City
+Atlanta,Jackson
+El Paso,Charlotte
+Chicago,Las Vegas
+Laredo,Richmond
+Laredo,Memphis
+Knoxville,Charleston
+Charlotte,Mobile
+Milwaukee,Laredo
+Charlotte,Tampa
+Allentown,Philadelphia
+Chicago,Cincinnati
+San Diego,Hartford
+Dallas,Jackson
+New Orleans,San Diego
+Lubbock,Norfolk
+Charlotte,Charleston
+Laredo,Montgomery
+San Francisco,Charlotte
+Jackson,San Antonio
+Allentown,Lubbock
+Fort Wayne,Allentown
+Madison,Laredo
+Albuquerque,Knoxville
+San Diego,Baltimore
+Providence,Allentown
+Tucson,Allentown
+Allentown,Baton Rouge
+San Diego,Houston
+Louisville,Chicago
+Norfolk,San Antonio
+Chicago,Nashville
+Green Bay,Norfolk
+Jackson,Nashville
+Allentown,San Francisco
+Grand Rapids,San Diego
+Memphis,Charlotte
+Amarillo,Laredo
+Shreveport,Chicago
+Oklahoma City,San Diego
+Charlotte,Albuquerque
+Charlotte,Toledo
+Jackson,Philadelphia
+Knoxville,New York
+Chicago,Shreveport
+Tulsa,Norfolk
+Jackson,Shreveport
+Dayton,Chicago
+Columbia,San Diego
+Bakersfield,Laredo
+Chicago,Tucson
+Norfolk,Philadelphia
+Jackson,Lexington
+Laredo,Detroit
+Jacksonville,Jackson
+Chicago,Los Angeles
+Charlotte,Chattanooga
+Allentown,Harrisburg
+Jackson,Tulsa
+Jackson,Grand Rapids
+Chicago,Milwaukee
+Jackson,Buffalo
+Norfolk,Lubbock
+Albany,San Diego
+Fort Wayne,Chicago
+Baltimore,Jackson
+Chattanooga,San Diego
+Allentown,Washington
+San Diego,Boston
+Knoxville,Phoenix
+Norfolk,Grand Rapids
+Norfolk,San Francisco
+Providence,Norfolk
+Madison,Jackson
+New York,Jackson
+Tulsa,Charlotte
+Charlotte,Phoenix
+Fresno,San Diego
+Jackson,Providence
+El Paso,Jackson
+Charlotte,Oklahoma City
+Chicago,Columbia
+Jackson,Columbia
+Hartford,Knoxville
+Knoxville,El Paso
+Indianapolis,Norfolk
+Phoenix,Chicago
+Kansas City,Allentown
+Norfolk,Providence
+Green Bay,Laredo
+San Francisco,Jackson
+Buffalo,Allentown
+Charlotte,El Paso
+Savannah,Knoxville
+Jackson,Reno
+Norfolk,Harrisburg
+Montgomery,Chicago
+Shreveport,Laredo
+Chicago,Corpus Christi
+Greensboro,Knoxville
+New Orleans,Allentown
+Jackson,Corpus Christi
+Richmond,Norfolk
+Tampa,Knoxville
+Detroit,Jackson
+Norfolk,Washington
+Charlotte,Cincinnati
+Washington,Laredo
+Philadelphia,Laredo
+Albuquerque,Charlotte
+San Diego,Philadelphia
+Jackson,Amarillo
+Memphis,Jackson
+Allentown,Kansas City
+Shreveport,San Diego
+Las Vegas,Norfolk
+Washington,San Diego
+Dayton,San Diego
+Chicago,Mobile
+Jackson,Mobile
+Chicago,Tampa
+San Diego,Lexington
+Syracuse,Allentown
+Jackson,Tampa
+Nashville,San Diego
+Allentown,Fort Wayne
+Harrisburg,Madison
+Knoxville,New Orleans
+Lubbock,Jackson
+Grand Rapids,Allentown
+San Antonio,Norfolk
+Little Rock,Norfolk
+San Diego,Baton Rouge
+Allentown,Syracuse
+Oklahoma City,Allentown
+Fort Wayne,Laredo
+Dallas,Indianapolis
+San Diego,Tulsa
+San Diego,Grand Rapids
+Jackson,Bakersfield
+Laredo,Baltimore
+San Diego,Buffalo
+Chicago,Charleston
+Baton Rouge,Jackson
+Allentown,Raleigh
+Cincinnati,Knoxville
+Kansas City,Chicago
+Allentown,Fresno
+Charlotte,New Orleans
+Tucson,Laredo
+Buffalo,Chicago
+Amarillo,Knoxville
+Las Vegas,New Orleans
+Los Angeles,Allentown
+Knoxville,Austin
+Corpus Christi,San Diego
+San Diego,Providence
+Chicago,Albuquerque
+Jackson,Albuquerque
+Jackson,Toledo
+Greensboro,Norfolk
+Phoenix,Laredo
+Tulsa,Jackson
+Albany,Allentown
+Detroit,Salt Lake City
+Tampa,Norfolk
+Chattanooga,Allentown
+San Diego,Harrisburg
+Milwaukee,Norfolk
+Knoxville,Richmond
+Knoxville,Memphis
+Charlotte,Atlanta
+San Antonio,Charlotte
+Richmond,Laredo
+Little Rock,Charlotte
+Syracuse,Chicago
+Jackson,Fresno
+Norfolk,Fort Wayne
+Norfolk,Syracuse
+Hartford,Charlotte
+Knoxville,Lubbock
+Charlotte,Richmond
+Charlotte,Memphis
+Norfolk,Raleigh
+Laredo,Boston
+Jackson,Chattanooga
+Raleigh,Chicago
+Montgomery,San Diego
+Las Vegas,Laredo
+Grand Rapids,Norfolk
+Oklahoma City,Norfolk
+Knoxville,Baton Rouge
+Jackson,Savannah
+Knoxville,Louisville
+San Diego,Amarillo
+Columbia,Chicago
+Savannah,Charlotte
+Cincinnati,Norfolk
+Allentown,Jacksonville
+Albuquerque,Jackson
+Austin,Chicago
+Amarillo,Norfolk
+Providence,Jackson
+Greensboro,Charlotte
+Toledo,Knoxville
+Tucson,Jackson
+Charlotte,Dallas
+Allentown,Greensboro
+Chicago,Phoenix
+Green Bay,Knoxville
+Charlotte,San Francisco
+Lexington,San Diego
+Laredo,San Antonio
+Milwaukee,Charlotte
+Salt Lake City,San Diego
+Jackson,Oklahoma City
+Chattanooga,Chicago
+Indianapolis,Jackson
+Louisville,Knoxville
+Bakersfield,Norfolk
+Jackson,Green Bay
+Albany,Norfolk
+Shreveport,Allentown
+Atlanta,San Diego
+Harrisburg,San Diego
+Chicago,El Paso
+Washington,Knoxville
+Washington,Allentown
+Jackson,Indianapolis
+Philadelphia,Knoxville
+Knoxville,Detroit
+New Orleans,Laredo
+Dayton,Knoxville
+Las Vegas,Providence
+Allentown,Nashville
+Dallas,San Diego
+Laredo,Philadelphia
+Nashville,Allentown
+Jackson,Madison
+Cincinnati,Charlotte
+San Francisco,Chicago
+Fresno,Norfolk
+Charlotte,Detroit
+San Diego,Toledo
+Jackson,Cincinnati
+Jackson,Greensboro
+Allentown,Shreveport
+Amarillo,Charlotte
+San Diego,Fort Wayne
+Laredo,Lubbock
+Norfolk,Jacksonville
+Reno,Chicago
+San Diego,Syracuse
+Las Vegas,Washington
+Allentown,Tucson
+Syracuse,Laredo
+Houston,Allentown
+Grand Rapids,Laredo
+Laredo,Louisville
+San Diego,Fresno
+Laredo,Grand Rapids
+Oklahoma City,Laredo
+Bakersfield,Charlotte
+Allentown,Tulsa
+Laredo,San Francisco
+Corpus Christi,Allentown
+Raleigh,Laredo
+Allentown,Buffalo
+San Diego,Chattanooga
+Allentown,Milwaukee
+Hartford,Jackson
+Jackson,Albany
+Columbia,Laredo
+Louisville,Norfolk
+Chicago,New Orleans
+Raleigh,San Diego
+Mobile,Knoxville
+Los Angeles,Laredo
+Norfolk,Nashville
+Shreveport,Norfolk
+Phoenix,Knoxville
+Baton Rouge,Chicago
+Norfolk,Albany
+Nashville,Chicago
+Savannah,Jackson
+Jacksonville,San Diego
+Lubbock,Charlotte
+Philadelphia,Norfolk
+Charlotte,New York
+Jackson,Tucson
+Albany,Laredo
+Dayton,Norfolk
+Laredo,Harrisburg
+Knoxville,Kansas City
+Allentown,Columbia
+Richmond,Knoxville
+San Diego,Oklahoma City
+Montgomery,Allentown
+Jackson,Los Angeles
+Knoxville,Hartford
+Jackson,Milwaukee
+Milwaukee,Jackson
+Norfolk,Lexington
+Houston,Chicago
+Toledo,Charlotte
+Chicago,Atlanta
+Charleston,San Diego
+Jackson,Atlanta
+Fresno,Laredo
+Norfolk,Tulsa
+New York,San Diego
+San Diego,Indianapolis
+Fort Wayne,Norfolk
+Charlotte,Hartford
+Norfolk,Buffalo
+Norfolk,Milwaukee
+Allentown,Corpus Christi
+Lexington,Allentown
+Chicago,Richmond
+San Diego,Jacksonville
+Chicago,Memphis
+Knoxville,Baltimore
+Jackson,Richmond
+Salt Lake City,Allentown
+Knoxville,Houston
+Shreveport,Charlotte
+Oklahoma City,Jackson
+Allentown,Amarillo
+San Diego,Greensboro
+Reno,Laredo
+Cincinnati,Jackson
+Washington,Charlotte
+San Francisco,San Diego
+Chicago,Montgomery
+Atlanta,Allentown
+Charlotte,Houston
+Kansas City,Knoxville
+Allentown,Mobile
+Reno,San Diego
+Buffalo,Knoxville
+Allentown,Tampa
+Norfolk,Columbia
+Dallas,Allentown
+Detroit,San Diego
+Jackson,Dallas
+Allentown,Bakersfield
+Allentown,Charleston
+San Diego,Nashville
+Bakersfield,Jackson
+Fort Wayne,Charlotte
+San Diego,Albany
+Montgomery,Norfolk
+Norfolk,Reno
+Dayton,Laredo
+Laredo,Salt Lake City
+San Diego,Shreveport
+Nashville,Laredo
+Tucson,Charlotte
+Norfolk,Corpus Christi
+Lexington,Chicago
+Salt Lake City,Chicago
+Laredo,Fort Wayne
+San Diego,Tucson
+Norfolk,Amarillo
+Allentown,Albuquerque
+Allentown,Toledo
+Laredo,Syracuse
+Baton Rouge,San Diego
+Syracuse,Knoxville
+Chicago,Detroit
+Knoxville,Jacksonville
+Jackson,Detroit
+Grand Rapids,Knoxville
+San Diego,Los Angeles
+Laredo,Fresno
+Houston,Laredo
+Phoenix,Charlotte
+Raleigh,Allentown
+San Diego,Milwaukee
+Raleigh,Knoxville
+Norfolk,Mobile
+Norfolk,Tampa
+Jackson,Dayton
+Harrisburg,Norfolk
+Kansas City,Norfolk
+Jacksonville,Allentown
+Columbia,Knoxville
+Norfolk,Bakersfield
+Richmond,Charlotte
+Knoxville,San Antonio
+Toledo,Jackson
+Allentown,Chattanooga
+Buffalo,Norfolk
+Los Angeles,Knoxville
+Green Bay,Jackson
+Tulsa,San Diego
+Baltimore,Allentown
+Mobile,Allentown
